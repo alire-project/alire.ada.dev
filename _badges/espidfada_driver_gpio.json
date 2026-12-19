@@ -1,0 +1,5 @@
+---
+layout: badge
+crate: "espidfada_driver_gpio"
+version:  "0.1.0"
+---
