@@ -1,0 +1,37 @@
+---
+layout: crate
+crate: "schild_genet_core"
+authors: ["Aleksandr Irganov"]
+maintainers: ["Aleksandr Irganov <nik0laich292@gmail.com>"]
+licenses: ["GPL-2.0-only"]
+websites: ["https://github.com/Nik0laic4/schild-genet-core"]
+tags: ["spark",
+"networking",
+"parsers",
+"verification",
+"embedded"]
+version: "1.0.0"
+short_description: "Proved SPARK network parsers/builders (IPv4, ARP, UDP, DHCP, DNS, TCP)"
+dependencies: []
+configuration_variables: []
+configuration_values: []
+
+---
+Proved SPARK 2022 network frame parsers and builders for Ethernet, ARP,
+IPv4, UDP, DHCP, DNS and TCP, with known-answer tests.
+
+The library provides byte-exact parsers (Parse_Ipv4, Parse_Arp, Parse_Udp,
+Parse_Dhcp_Offer, Parse_Dns_Header, Parse_Tcp, Extract_Dns_A) and their
+builders (Build_Arp, Build_Ipv4, Build_Udp, Build_Dhcp_Discover, Build_Dns_Query,
+Build_Tcp_Frame), plus RFC 1071 checksums and frame classification
+(Is_Broadcast, Is_Multicast, Ether_Type). Every Post is byte-exact and
+checked by gnatprove at SPARK Level 4; round-trip lemmas (Build then Parse)
+are proved for the mirrored protocols.
+
+Proved at SPARK Level 4 with 382 checks, 0 unproved, on gnatprove 16.2.0.
+Two units are SPARK_Mode => Off (Schild_Net_Core_C, Schild_Net_Build_C) and
+are trusted assumptions, not proved; their contracts are consumed by the
+proved core. This is not a TCP/IP stack: no socket API, no retransmission,
+no connection management.
+
+
