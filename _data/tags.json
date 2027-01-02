@@ -1,0 +1,9654 @@
+[
+    {
+        "name": "embedded",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "pico_bsp",
+            "rp2040_hal",
+            "cortex_m",
+            "adacl_serial",
+            "a0b_stm32g4",
+            "muntsos_beaglebone",
+            "pico_ada_c07_buzzer",
+            "a0b_awaits_astc",
+            "light_nrf52840",
+            "bbs_lisp",
+            "bbqueue",
+            "cbor_ada",
+            "a0b_time",
+            "libsimpleio",
+            "light_tasking_nrf52840",
+            "bb_pico_bsp",
+            "pico_ada_c03_led_bar",
+            "atomic",
+            "pico_ada_c02_button_and_led",
+            "muntsos_raspberrypi1",
+            "blink_led_blackpill_stm32f401",
+            "sh1107_driver",
+            "usb_embedded",
+            "espidf_nvs_flash",
+            "functional",
+            "littlefs",
+            "bbs_embed_common",
+            "png_embed",
+            "pico_ada_c09_ad_converter",
+            "a0b_gpio",
+            "a0b_stm32f401_gpio",
+            "light_tasking_nrf52832",
+            "espidf_event",
+            "linux_hal",
+            "pico_ada_c01_blink_lt",
+            "a0b_stm32f401",
+            "pico_st7789",
+            "bivouac_resample",
+            "softdev",
+            "a0b_stm32f401_tim11_timer",
+            "light_rp2040",
+            "blink_led_weact_stm32g474",
+            "q30_ahrs",
+            "espidf_gnat_runtime",
+            "muntsos_raspberrypi4",
+            "edc_client",
+            "adacl_embedded",
+            "midi",
+            "nrf5x_hal",
+            "hal",
+            "wolfssl",
+            "espidf_http_server",
+            "wioe5_ham1",
+            "light_nrf52833",
+            "a0b_armv7m_systick_clock_timer",
+            "hkdf_ada",
+            "minisamd51_example",
+            "embedded_components",
+            "pico_ada_c08_serial_communication",
+            "a0b_timer",
+            "webif_example",
+            "button_led_weact_stm32g474",
+            "embedded_nrf52832",
+            "lookahead_dither",
+            "a0b_awaits_armv7m",
+            "bare_runtime",
+            "tresses",
+            "espidfada_timer",
+            "bbs_embed_linux",
+            "gfx_1bit",
+            "basalt",
+            "shall",
+            "espidf_tinyusb_msc",
+            "glyph",
+            "mavlink_ardupilotmega_v2",
+            "light_weact_stm32g474",
+            "wioe5_ham2",
+            "espidf_partition",
+            "a0b_atsam3x8e_gpio",
+            "espidf_tinyusb",
+            "espidf",
+            "muntsos_raspberrypi3",
+            "light_rp2350",
+            "sh1107",
+            "microbit_examples",
+            "embedded_nrf52833",
+            "a0b_stm32g474",
+            "embedded_rp2350",
+            "startup_gen",
+            "light_tasking_stm32g4xx",
+            "st7789",
+            "espidf_mdns",
+            "embedded_nrf52840",
+            "avrada_lib",
+            "mavlink_ardupilotmega",
+            "pico_ada_c01_blink",
+            "light_tasking_rp2040",
+            "schild_genet_core",
+            "hybrid_lib_ada",
+            "bbs_webif",
+            "muntsos_raspberrypi5",
+            "noise_nugget_sdk",
+            "mavlink_common",
+            "espidf_fatfs",
+            "light_tasking_nrf52833",
+            "itsybitsy_bsp",
+            "avrada_rts",
+            "light_stm32f4xx",
+            "tiny_rp2040_bsp",
+            "light_stm32f0xx",
+            "light_arduino_due",
+            "a0b_atsam3x8e_twi_i2c",
+            "a0b_stm32g474_gpio",
+            "adl_middleware",
+            "ieee_ethernet",
+            "mcp2221",
+            "microbit_bsp",
+            "a0b_stm32f401_dma",
+            "samd51_hal",
+            "pico_ada_c01_blink_e",
+            "pygamer_bsp",
+            "muntsos_aarch64",
+            "espidf_netif",
+            "light_tasking_stm32f0xx",
+            "light_tasking_rp2350",
+            "button_led_arduino_due",
+            "light_tasking_stm32f4xx",
+            "light_fk723m1_zgt6",
+            "espidfada",
+            "blake3",
+            "ccsds_ada",
+            "ada_sqlite3",
+            "button_led_blackpill_stm32f401",
+            "a0b_sensirion",
+            "espidfada_driver_gpio",
+            "stm32f0x2_hal",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "embedded_stm32f0xx",
+            "eeprom_i2c",
+            "cose_ada",
+            "pico_ada_c10_potentiometer_led",
+            "a0b_stm32h723",
+            "embedded_rp2040",
+            "mavlink_shared",
+            "a0b_stm32f2_generic_gpio",
+            "a0b_armv7m",
+            "a0b_i2c",
+            "ml_dsa",
+            "wioe5_p2p",
+            "a0b_exti",
+            "mavlink_common_v2",
+            "adamodbus",
+            "hmac_ada",
+            "embedded_stm32g4xx",
+            "embedded_nrf54l_app",
+            "lvgl_ada",
+            "pico_ada_c04_pwm",
+            "radio_kit",
+            "a0b_atsam3x8e_tc5_timer",
+            "minisamd51_bsp",
+            "light_tasking_nrf54l_app",
+            "tb6612_driver",
+            "adacl",
+            "ltp_305",
+            "a0b_espidf_timer_clock_timer",
+            "embedded_stm32g0xx",
+            "a0b_atsam3x8e",
+            "itsybitsy_rp2040_bsp",
+            "blinkenlights",
+            "a0b_stm32g4_gpio",
+            "blink_led_arduino_due",
+            "a0b_armv7m_systick_clock",
+            "espidf_driver_i2c",
+            "avrada_examples",
+            "hex_string",
+            "a0b_stm32f2_generic_exti",
+            "light_stm32g0xx",
+            "muntsos_raspberrypi2",
+            "embedded_stm32f4xx",
+            "slip",
+            "q_elementary",
+            "icm20948",
+            "espidf_wear_levelling",
+            "light_tasking_stm32g0xx",
+            "espidf_wifi",
+            "a0b_stm32f401_i2c",
+            "light_nrf52832",
+            "sha3",
+            "hex_format",
+            "espidf_spiffs",
+            "light_nrf54l_app",
+            "chests",
+            "pico_xbsp",
+            "ml_kem",
+            "remoteio",
+            "esp_idf",
+            "elogs",
+            "light_stm32g4xx",
+            "avrada_mcu",
+            "transport_kit",
+            "pico_examples",
+            "cobs"
+        ]
+    },
+    {
+        "name": "bsp",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "pico_bsp",
+            "light_weact_stm32g474",
+            "itsybitsy_bsp",
+            "tiny_rp2040_bsp",
+            "light_arduino_due",
+            "microbit_bsp",
+            "pygamer_bsp",
+            "light_fk723m1_zgt6",
+            "itsybitsy_rp2040_bsp"
+        ]
+    },
+    {
+        "name": "light",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "light_weact_stm32g474",
+            "light_arduino_due",
+            "light_fk723m1_zgt6",
+            "elogs"
+        ]
+    },
+    {
+        "name": "blackpill",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "blink_led_blackpill_stm32f401",
+            "button_led_blackpill_stm32f401"
+        ]
+    },
+    {
+        "name": "stm32",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "a0b_stm32g4",
+            "a0b_stm32f401_gpio",
+            "a0b_stm32f401",
+            "a0b_stm32f401_tim11_timer",
+            "enet_stm32",
+            "glyph",
+            "light_weact_stm32g474",
+            "a0b_stm32g474",
+            "a0b_stm32g474_gpio",
+            "a0b_stm32f401_dma",
+            "light_fk723m1_zgt6",
+            "a0b_stm32h723",
+            "a0b_stm32f2_generic_gpio",
+            "a0b_stm32g4_gpio",
+            "a0b_stm32f2_generic_exti",
+            "a0b_stm32f401_i2c"
+        ]
+    },
+    {
+        "name": "stm32f4",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "a0b_stm32f401",
+            "a0b_stm32f401_tim11_timer",
+            "light_stm32f4xx",
+            "a0b_stm32f401_dma",
+            "light_tasking_stm32f4xx",
+            "embedded_stm32f4xx",
+            "a0b_stm32f401_i2c"
+        ]
+    },
+    {
+        "name": "stm32f401",
+        "crates": [
+            "light_blackpill_stm32f401",
+            "blink_led_blackpill_stm32f401",
+            "a0b_stm32f401_gpio",
+            "a0b_stm32f401",
+            "a0b_stm32f401_tim11_timer",
+            "a0b_stm32f401_dma",
+            "button_led_blackpill_stm32f401",
+            "a0b_stm32f401_i2c"
+        ]
+    },
+    {
+        "name": "unicode",
+        "crates": [
+            "utf8test",
+            "adacl_regexp",
+            "texts",
+            "uxstrings",
+            "vss_text",
+            "aaa_texts",
+            "vss",
+            "vss_extra",
+            "matreshka_league",
+            "umwi",
+            "braillart",
+            "emojis",
+            "nstd",
+            "universal_text_file"
+        ]
+    },
+    {
+        "name": "utf-8",
+        "crates": [
+            "utf8test",
+            "nstd"
+        ]
+    },
+    {
+        "name": "latin-1",
+        "crates": [
+            "utf8test"
+        ]
+    },
+    {
+        "name": "terminal",
+        "crates": [
+            "utf8test",
+            "aaa_texts",
+            "dummyserver",
+            "termicap",
+            "wordle",
+            "wordlelib",
+            "dashera",
+            "progress_indicators",
+            "trendy_terminal",
+            "ansiada"
+        ]
+    },
+    {
+        "name": "gnoga",
+        "crates": [
+            "gnoga_test",
+            "gnoga_demo",
+            "tp7_gnoga",
+            "gnoga_tools",
+            "ppag",
+            "tp7_gnoga_examples",
+            "gnoga_tuto"
+        ]
+    },
+    {
+        "name": "test",
+        "crates": [
+            "gnoga_test",
+            "aunit",
+            "trendy_test",
+            "dummyserver",
+            "strategy",
+            "gnatcov_bin",
+            "testlog",
+            "gnatcov",
+            "bbt"
+        ]
+    },
+    {
+        "name": "access-control",
+        "crates": [
+            "uhppoted_lib"
+        ]
+    },
+    {
+        "name": "uhppote",
+        "crates": [
+            "uhppoted_lib"
+        ]
+    },
+    {
+        "name": "libadalang",
+        "crates": [
+            "lal_highlight",
+            "gnattest",
+            "libadalang",
+            "gnattest_bin",
+            "libadalang_tools",
+            "gnatformat_bin",
+            "adalang_analyzer"
+        ]
+    },
+    {
+        "name": "static-analysis",
+        "crates": [
+            "lal_highlight",
+            "libadalang",
+            "libadalang_tools",
+            "adalang_analyzer"
+        ]
+    },
+    {
+        "name": "web",
+        "crates": [
+            "serverfaces_unit",
+            "elada",
+            "matreshka_servlet",
+            "matreshka_soap_wsse",
+            "utilada_curl",
+            "aws",
+            "matreshka_soap",
+            "adalabs_awsi",
+            "gnoga",
+            "yass",
+            "webif_example",
+            "matreshka_fastcgi",
+            "awa_unit",
+            "openapi_server",
+            "openai",
+            "wi2wic",
+            "matreshka_spikedog_awsd",
+            "bbs_webif",
+            "matreshka_spikedog_api",
+            "servletada",
+            "servletada_aws",
+            "meadowsweet_jintp",
+            "meadowsweet",
+            "awa",
+            "utilada_aws",
+            "jwt",
+            "sparrow_templates",
+            "webdriver",
+            "matreshka_spikedog_core",
+            "servletada_ews",
+            "servletada_unit",
+            "sparrow_http",
+            "serverfaces",
+            "ews",
+            "openapi"
+        ]
+    },
+    {
+        "name": "servlet",
+        "crates": [
+            "serverfaces_unit",
+            "matreshka_servlet",
+            "matreshka_spikedog_awsd",
+            "matreshka_spikedog_api",
+            "servletada",
+            "servletada_aws",
+            "matreshka_spikedog_core",
+            "servletada_ews",
+            "servletada_unit",
+            "serverfaces"
+        ]
+    },
+    {
+        "name": "http",
+        "crates": [
+            "serverfaces_unit",
+            "matreshka_servlet",
+            "utilada_curl",
+            "aws",
+            "sparrow_open_telemetry",
+            "adalabs_awsi",
+            "gnoga",
+            "webif_example",
+            "matreshka_fastcgi",
+            "dummyserver",
+            "bbs_webif",
+            "servletada",
+            "servletada_aws",
+            "utilada_aws",
+            "servletada_ews",
+            "servletada_unit",
+            "sparrow_http",
+            "serverfaces",
+            "uarp_sdk",
+            "sparrow_client"
+        ]
+    },
+    {
+        "name": "framework",
+        "crates": [
+            "serverfaces_unit",
+            "awa_unit",
+            "gwindows",
+            "awa"
+        ]
+    },
+    {
+        "name": "facelet",
+        "crates": [
+            "serverfaces_unit"
+        ]
+    },
+    {
+        "name": "jsf",
+        "crates": [
+            "serverfaces_unit"
+        ]
+    },
+    {
+        "name": "testing",
+        "crates": [
+            "serverfaces_unit",
+            "mutant",
+            "gnattest",
+            "matreshka_amf_utp",
+            "awa_unit",
+            "strategy",
+            "utilada_unit",
+            "gnattest_bin",
+            "bbt",
+            "servletada_unit",
+            "scripted_testing"
+        ]
+    },
+    {
+        "name": "nostd",
+        "crates": [
+            "pico_bsp",
+            "rp2040_hal",
+            "cortex_m",
+            "bbqueue",
+            "atomic",
+            "usb_embedded",
+            "littlefs",
+            "midi",
+            "nrf5x_hal",
+            "hal",
+            "minisamd51_example",
+            "embedded_components",
+            "tresses",
+            "basalt",
+            "geste",
+            "microbit_examples",
+            "startup_gen",
+            "st7789",
+            "itsybitsy_bsp",
+            "tiny_rp2040_bsp",
+            "adl_middleware",
+            "microbit_bsp",
+            "samd51_hal",
+            "pygamer_bsp",
+            "libsap",
+            "stm32f0x2_hal",
+            "eeprom_i2c",
+            "minisamd51_bsp",
+            "itsybitsy_rp2040_bsp",
+            "virtapu",
+            "chests",
+            "esp_idf",
+            "pico_examples",
+            "cobs"
+        ]
+    },
+    {
+        "name": "raspberrypi",
+        "crates": [
+            "pico_bsp",
+            "rp2040_hal",
+            "libsimpleio"
+        ]
+    },
+    {
+        "name": "pico",
+        "crates": [
+            "pico_bsp",
+            "pico_ada_c07_buzzer",
+            "bb_pico_bsp",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "pico_ada_c09_ad_converter",
+            "pico_ada_c01_blink_lt",
+            "pico_ada_c08_serial_communication",
+            "pico_ada_c01_blink",
+            "pico_ultrasonic_ranger",
+            "pico_ada_c01_blink_e",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "pico_ada_c10_potentiometer_led",
+            "pico_ada_c04_pwm",
+            "pico_xbsp",
+            "pico_examples"
+        ]
+    },
+    {
+        "name": "rp2040",
+        "crates": [
+            "pico_bsp",
+            "rp2040_hal",
+            "pico_ada_c07_buzzer",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "pico_ada_c09_ad_converter",
+            "munts_rp2040_lib_embedded",
+            "pico_ada_c01_blink_lt",
+            "pico_st7789",
+            "edc_client",
+            "pico_ada_c08_serial_communication",
+            "glyph",
+            "sh1107",
+            "pico_ada_c01_blink",
+            "itsybitsy_bsp",
+            "tiny_rp2040_bsp",
+            "pico_ada_c01_blink_e",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "eeprom_i2c",
+            "pico_ada_c10_potentiometer_led",
+            "pico_ada_c04_pwm",
+            "radio_kit",
+            "ltp_305",
+            "itsybitsy_rp2040_bsp",
+            "pico_xbsp",
+            "transport_kit",
+            "pico_examples"
+        ]
+    },
+    {
+        "name": "spark",
+        "crates": [
+            "sparknacl",
+            "spark_unbound",
+            "adacl_serial",
+            "amv",
+            "bbqueue",
+            "cbor_ada",
+            "atomic",
+            "coap_spark",
+            "mutant",
+            "sh1107_driver",
+            "functional",
+            "coap_client",
+            "q30_ahrs",
+            "adacl_embedded",
+            "wolfssl",
+            "sparrow_postgres",
+            "hkdf_ada",
+            "libcrc",
+            "lookahead_dither",
+            "proven_components",
+            "vaton",
+            "gfx_1bit",
+            "basalt",
+            "shall",
+            "sparrow_json",
+            "anteforth",
+            "zoneinfo",
+            "crdt",
+            "blake2b",
+            "schild_genet_core",
+            "p256_ada",
+            "hybrid_lib_ada",
+            "sparrow_valkey",
+            "spark_math",
+            "blake2s",
+            "covex",
+            "xoshiro",
+            "sparrow_core",
+            "clara",
+            "iblt",
+            "endianness",
+            "termicap",
+            "program_proofs_in_spark",
+            "libsap",
+            "sparrow_jwt",
+            "spat",
+            "blake3",
+            "ccsds_ada",
+            "bigints",
+            "cose_ada",
+            "libkeccak",
+            "ml_dsa",
+            "adamodbus",
+            "df_vulkan",
+            "hmac_ada",
+            "distance",
+            "adacl",
+            "hex_string",
+            "saatana",
+            "slip",
+            "q_elementary",
+            "smb",
+            "icm20948",
+            "grammaticus",
+            "sha3",
+            "ml_kem",
+            "elogs",
+            "cobs"
+        ]
+    },
+    {
+        "name": "cryptography",
+        "crates": [
+            "sparknacl",
+            "raiden",
+            "sha1",
+            "fastpbkdf2_ada",
+            "hkdf_ada",
+            "sha2",
+            "system_random",
+            "p256_ada",
+            "blake3",
+            "bigints",
+            "chacha20",
+            "libkeccak",
+            "sparrow_crypto",
+            "ml_dsa",
+            "hmac_ada",
+            "hmac",
+            "saatana",
+            "pbkdf2",
+            "sha3",
+            "ml_kem"
+        ]
+    },
+    {
+        "name": "security",
+        "crates": [
+            "sparknacl",
+            "raiden",
+            "akt",
+            "sha1",
+            "hkdf_ada",
+            "sha2",
+            "system_random",
+            "blake3",
+            "chacha20",
+            "cose_ada",
+            "libkeccak",
+            "ml_dsa",
+            "hmac_ada",
+            "hmac",
+            "rand",
+            "keystoreada",
+            "pbkdf2",
+            "security",
+            "sha3",
+            "ml_kem"
+        ]
+    },
+    {
+        "name": "nacl",
+        "crates": [
+            "sparknacl"
+        ]
+    },
+    {
+        "name": "curve25519",
+        "crates": [
+            "sparknacl"
+        ]
+    },
+    {
+        "name": "ed25519",
+        "crates": [
+            "sparknacl"
+        ]
+    },
+    {
+        "name": "tweetnacl",
+        "crates": [
+            "sparknacl"
+        ]
+    },
+    {
+        "name": "tutorial",
+        "crates": [
+            "wikibook",
+            "ppa_gtkada",
+            "ppag",
+            "gnoga_tuto"
+        ]
+    },
+    {
+        "name": "wikibook",
+        "crates": [
+            "wikibook"
+        ]
+    },
+    {
+        "name": "library",
+        "crates": [
+            "adacl_regexp",
+            "adacl_serial",
+            "adacl_embedded",
+            "gade",
+            "adacl_desktop",
+            "adacl_sar",
+            "libhello",
+            "hybrid_lib_ada",
+            "adacl",
+            "adacl_aunit",
+            "adacl_eastrings"
+        ]
+    },
+    {
+        "name": "strings",
+        "crates": [
+            "adacl_regexp",
+            "format_strings",
+            "adacl_sar",
+            "splitter",
+            "nstd",
+            "aho_corasick",
+            "adacl_eastrings"
+        ]
+    },
+    {
+        "name": "wide-strings",
+        "crates": [
+            "adacl_regexp"
+        ]
+    },
+    {
+        "name": "search",
+        "crates": [
+            "adacl_regexp",
+            "adacl_sar",
+            "septum",
+            "aho_corasick"
+        ]
+    },
+    {
+        "name": "regexp",
+        "crates": [
+            "adacl_regexp",
+            "matreshka_league"
+        ]
+    },
+    {
+        "name": "ada2022",
+        "crates": [
+            "adacl_regexp",
+            "adacl_serial",
+            "pico_ada_c07_buzzer",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "functional",
+            "pico_ada_c09_ad_converter",
+            "pico_ada_c01_blink_lt",
+            "adacl_embedded",
+            "pico_ada_c08_serial_communication",
+            "mos6502_create_nop",
+            "adacl_desktop",
+            "adacl_sar",
+            "pico_ada_c01_blink",
+            "mos6502_create_reset",
+            "mos6502_create_led",
+            "pico_ada_c01_blink_e",
+            "clara",
+            "lwt",
+            "bigints",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "pico_ada_c10_potentiometer_led",
+            "rand_bigints",
+            "pico_ada_c04_pwm",
+            "adacl",
+            "adacl_aunit",
+            "adacl_eastrings",
+            "pico_xbsp"
+        ]
+    },
+    {
+        "name": "unbound",
+        "crates": [
+            "spark_unbound"
+        ]
+    },
+    {
+        "name": "gnatcoll",
+        "crates": [
+            "gnatcoll_gmp",
+            "gnatcoll",
+            "gnatcoll_iconv",
+            "gnatcoll_minimal",
+            "gnatcoll_lzma",
+            "gnatcoll_python3",
+            "gnatcoll_readline",
+            "gnatcoll_syslog",
+            "gnatcoll_zlib",
+            "gnatcoll_xref",
+            "gnatcoll_omp",
+            "gnatcoll_sql",
+            "gnatcoll_postgres",
+            "gnatcoll_python",
+            "gnatcoll_sqlite",
+            "gnatcoll_projects"
+        ]
+    },
+    {
+        "name": "bindings",
+        "crates": [
+            "gnatcoll_gmp",
+            "affecto",
+            "gnatcoll_iconv",
+            "intl",
+            "czmq_ada",
+            "admpfr",
+            "gnatcoll_lzma",
+            "gnatcoll_python3",
+            "florist_blady",
+            "gnatcoll_readline",
+            "gnatcoll_syslog",
+            "gnatcoll_zlib",
+            "secretada",
+            "gnatcoll_omp",
+            "gnatcoll_python",
+            "magicada"
+        ]
+    },
+    {
+        "name": "gmp",
+        "crates": [
+            "gnatcoll_gmp",
+            "cbound_gmp"
+        ]
+    },
+    {
+        "name": "arbitrary",
+        "crates": [
+            "gnatcoll_gmp"
+        ]
+    },
+    {
+        "name": "precision",
+        "crates": [
+            "gnatcoll_gmp"
+        ]
+    },
+    {
+        "name": "arithmetic",
+        "crates": [
+            "gnatcoll_gmp",
+            "lace_math"
+        ]
+    },
+    {
+        "name": "expression",
+        "crates": [
+            "elada"
+        ]
+    },
+    {
+        "name": "expander",
+        "crates": [
+            "elada"
+        ]
+    },
+    {
+        "name": "parser",
+        "crates": [
+            "elada",
+            "wikiada",
+            "hac",
+            "tzif",
+            "sparrow_json",
+            "ayacc",
+            "field_spans",
+            "clara",
+            "aflex",
+            "opentoken",
+            "x1804",
+            "tinyaml",
+            "emacs_gpr_mode",
+            "emacs_wisitoken_grammar_mode",
+            "wisitoken",
+            "nmea_0183"
+        ]
+    },
+    {
+        "name": "drivers",
+        "crates": [
+            "rp2040_hal",
+            "nrf5x_hal",
+            "st7789",
+            "avrada_lib",
+            "samd51_hal",
+            "stm32f0x2_hal"
+        ]
+    },
+    {
+        "name": "music",
+        "crates": [
+            "musicplayer",
+            "rtmidi",
+            "emdee"
+        ]
+    },
+    {
+        "name": "audio",
+        "crates": [
+            "musicplayer",
+            "asfml",
+            "linux_hal",
+            "bivouac_resample",
+            "lookahead_dither",
+            "tresses",
+            "noise_nugget_sdk",
+            "audio_base",
+            "canberra_ada",
+            "virtapu",
+            "audio_wavefiles"
+        ]
+    },
+    {
+        "name": "player",
+        "crates": [
+            "musicplayer",
+            "emdee"
+        ]
+    },
+    {
+        "name": "fft",
+        "crates": [
+            "affecto"
+        ]
+    },
+    {
+        "name": "dsp",
+        "crates": [
+            "affecto",
+            "bivouac_resample",
+            "lookahead_dither",
+            "noise_nugget_sdk"
+        ]
+    },
+    {
+        "name": "math",
+        "crates": [
+            "affecto",
+            "orka_tensors_gpu",
+            "cbound_gmp",
+            "lace_math",
+            "spark_math",
+            "wren",
+            "orka_tensors_cpu",
+            "orka_transforms",
+            "orka_numerics",
+            "q_elementary"
+        ]
+    },
+    {
+        "name": "fourier",
+        "crates": [
+            "affecto"
+        ]
+    },
+    {
+        "name": "arm",
+        "crates": [
+            "cortex_m",
+            "muntsos_beaglebone",
+            "muntsos_raspberrypi1",
+            "hostarm",
+            "glyph",
+            "muntsos_raspberrypi2"
+        ]
+    },
+    {
+        "name": "ulid",
+        "crates": [
+            "ulid"
+        ]
+    },
+    {
+        "name": "uuid",
+        "crates": [
+            "ulid",
+            "uuids"
+        ]
+    },
+    {
+        "name": "guid",
+        "crates": [
+            "ulid",
+            "uuids"
+        ]
+    },
+    {
+        "name": "identifier",
+        "crates": [
+            "ulid"
+        ]
+    },
+    {
+        "name": "timestamp",
+        "crates": [
+            "ulid"
+        ]
+    },
+    {
+        "name": "serial",
+        "crates": [
+            "adacl_serial",
+            "libsimpleio",
+            "mcp2221",
+            "adamodbus",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "io",
+        "crates": [
+            "adacl_serial",
+            "controlled_io",
+            "image_io"
+        ]
+    },
+    {
+        "name": "streams",
+        "crates": [
+            "adacl_serial",
+            "utilada_lzma",
+            "utilada",
+            "octet_memory_stream"
+        ]
+    },
+    {
+        "name": "communication",
+        "crates": [
+            "adacl_serial",
+            "radio_kit"
+        ]
+    },
+    {
+        "name": "binding",
+        "crates": [
+            "df_ccv",
+            "asfml",
+            "raylib",
+            "df_llama",
+            "lace_swig",
+            "cbound_gmp",
+            "opencv_geometry",
+            "df_imgui",
+            "cre8or_generic_image_handling_example",
+            "openglada_glfw",
+            "ncursesada",
+            "opencv_core",
+            "swig4ada_support",
+            "zeromq_ada",
+            "df_box2d",
+            "keynub_licdongle",
+            "cre8or_generic_image_handling",
+            "chipmunk2d",
+            "swig4ada",
+            "df_vulkan",
+            "swig4ada_gui",
+            "df_stb",
+            "ada_lua",
+            "opencv_imgproc",
+            "openglada",
+            "esp_idf"
+        ]
+    },
+    {
+        "name": "image",
+        "crates": [
+            "df_ccv",
+            "amv",
+            "png_embed",
+            "image_io",
+            "qoi",
+            "easy_graphics",
+            "df_stb",
+            "gid"
+        ]
+    },
+    {
+        "name": "computer-vision",
+        "crates": [
+            "df_ccv",
+            "opencv_geometry",
+            "opencv_core",
+            "opencv_imgproc"
+        ]
+    },
+    {
+        "name": "ccv",
+        "crates": [
+            "df_ccv"
+        ]
+    },
+    {
+        "name": "a0b",
+        "crates": [
+            "a0b_stm32g4",
+            "a0b_awaits_astc",
+            "a0b_time",
+            "blink_led_blackpill_stm32f401",
+            "espidf_nvs_flash",
+            "a0b_stm32f401_gpio",
+            "espidf_event",
+            "a0b_stm32f401",
+            "a0b_buffers",
+            "a0b_stm32f401_tim11_timer",
+            "blink_led_weact_stm32g474",
+            "espidf_gnat_runtime",
+            "espidf_http_server",
+            "a0b_asynchronous_operations",
+            "a0b_armv7m_systick_clock_timer",
+            "a0b_timer",
+            "button_led_weact_stm32g474",
+            "a0b_awaits_armv7m",
+            "espidfada_timer",
+            "espidf_tinyusb_msc",
+            "espidf_partition",
+            "a0b_atsam3x8e_gpio",
+            "espidf_tinyusb",
+            "espidf",
+            "a0b_stm32g474",
+            "espidf_mdns",
+            "a0b_tools",
+            "a0b_callbacks",
+            "espidf_fatfs",
+            "light_arduino_due",
+            "a0b_stm32g474_gpio",
+            "a0b_base",
+            "a0b_stm32f401_dma",
+            "espidf_netif",
+            "button_led_arduino_due",
+            "light_fk723m1_zgt6",
+            "espidfada",
+            "button_led_blackpill_stm32f401",
+            "a0b_sensirion",
+            "espidfada_driver_gpio",
+            "a0b_stm32h723",
+            "a0b_stm32f2_generic_gpio",
+            "a0b_armv7m",
+            "a0b_i2c",
+            "a0b_exti",
+            "a0b_atsam3x8e_tc5_timer",
+            "a0b_espidf_timer_clock_timer",
+            "a0b_atsam3x8e",
+            "a0b_stm32g4_gpio",
+            "blink_led_arduino_due",
+            "a0b_armv7m_systick_clock",
+            "a0b_stm32f2_generic_exti",
+            "espidf_wear_levelling",
+            "espidf_wifi",
+            "a0b_stm32f401_i2c",
+            "espidf_spiffs"
+        ]
+    },
+    {
+        "name": "stm32g4",
+        "crates": [
+            "a0b_stm32g4",
+            "light_weact_stm32g474",
+            "a0b_stm32g474",
+            "light_tasking_stm32g4xx",
+            "a0b_stm32g474_gpio",
+            "embedded_stm32g4xx",
+            "a0b_stm32g4_gpio",
+            "light_stm32g4xx"
+        ]
+    },
+    {
+        "name": "muntsos",
+        "crates": [
+            "muntsos_beaglebone",
+            "muntsos_raspberrypi1",
+            "muntsos_raspberrypi4",
+            "muntsos_raspberrypi3",
+            "muntsos_raspberrypi5",
+            "muntsos_aarch64",
+            "muntsos_raspberrypi2"
+        ]
+    },
+    {
+        "name": "linux",
+        "crates": [
+            "muntsos_beaglebone",
+            "libsimpleio",
+            "muntsos_raspberrypi1",
+            "inotify",
+            "keypadder",
+            "linux_hal",
+            "muntsos_raspberrypi4",
+            "wioe5_ham1",
+            "wioe5_ham2",
+            "muntsos_raspberrypi3",
+            "cpuload",
+            "muntsos_raspberrypi5",
+            "alr2appimage",
+            "mcp2221",
+            "powerjoular",
+            "termicap",
+            "muntsos_aarch64",
+            "evdev",
+            "wioe5_p2p",
+            "muntsos_raspberrypi2",
+            "canberra_ada",
+            "joularcore",
+            "epoll",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "beaglebone",
+        "crates": [
+            "muntsos_beaglebone",
+            "libsimpleio"
+        ]
+    },
+    {
+        "name": "simulator",
+        "crates": [
+            "eagle_lander",
+            "shoot_n_loot",
+            "cheddar",
+            "lvgl_ada_simulator",
+            "pygamer_simulator"
+        ]
+    },
+    {
+        "name": "game",
+        "crates": [
+            "eagle_lander",
+            "cards",
+            "mine_detector",
+            "shoot_n_loot",
+            "mage",
+            "bingada",
+            "geste",
+            "df_box2d",
+            "honki_tonks_zivilisationen",
+            "pygamer_bsp",
+            "play_2048",
+            "wordle",
+            "wordlelib",
+            "orka",
+            "tiled_code_gen",
+            "pygamer_simulator",
+            "mage_hat",
+            "virtapu",
+            "suika_programing"
+        ]
+    },
+    {
+        "name": "gtk",
+        "crates": [
+            "eagle_lander",
+            "adagl_gtk3",
+            "bingada",
+            "lsystem_editor",
+            "aicwl",
+            "swig4ada_gui",
+            "gtkada",
+            "dashera"
+        ]
+    },
+    {
+        "name": "vision",
+        "crates": [
+            "amv"
+        ]
+    },
+    {
+        "name": "imageprocessing",
+        "crates": [
+            "amv"
+        ]
+    },
+    {
+        "name": "machinevision",
+        "crates": [
+            "amv"
+        ]
+    },
+    {
+        "name": "blob",
+        "crates": [
+            "amv"
+        ]
+    },
+    {
+        "name": "caliper",
+        "crates": [
+            "amv"
+        ]
+    },
+    {
+        "name": "barcode",
+        "crates": [
+            "amv",
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "qrcode",
+        "crates": [
+            "amv",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "raspberry",
+        "crates": [
+            "pico_ada_c07_buzzer",
+            "libsimpleio",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "pico_ada_c09_ad_converter",
+            "pico_ada_c01_blink_lt",
+            "pico_ada_c08_serial_communication",
+            "raspberry_bsp",
+            "pico_ada_c01_blink",
+            "pico_ada_c01_blink_e",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "pico_ada_c10_potentiometer_led",
+            "pico_ada_c04_pwm",
+            "pico_xbsp"
+        ]
+    },
+    {
+        "name": "pi",
+        "crates": [
+            "pico_ada_c07_buzzer",
+            "libsimpleio",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "pico_ada_c09_ad_converter",
+            "pico_ada_c01_blink_lt",
+            "pico_ada_c08_serial_communication",
+            "raspberry_bsp",
+            "pico_ada_c01_blink",
+            "pico_ada_c01_blink_e",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "pico_ada_c10_potentiometer_led",
+            "pico_ada_c04_pwm",
+            "pico_xbsp"
+        ]
+    },
+    {
+        "name": "tasking",
+        "crates": [
+            "pico_ada_c07_buzzer",
+            "a0b_awaits_astc",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "pico_ada_c09_ad_converter",
+            "workers",
+            "pico_ada_c01_blink_lt",
+            "pico_ada_c08_serial_communication",
+            "ashell_safe",
+            "pico_ada_c01_blink_e",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "pico_ada_c10_potentiometer_led",
+            "pico_ada_c04_pwm",
+            "pico_xbsp"
+        ]
+    },
+    {
+        "name": "light-tasking",
+        "crates": [
+            "pico_ada_c07_buzzer",
+            "pico_ada_c03_led_bar",
+            "pico_ada_c02_button_and_led",
+            "pico_ada_c09_ad_converter",
+            "pico_ada_c01_blink_lt",
+            "pico_ada_c08_serial_communication",
+            "pico_ada_c01_blink_e",
+            "pico_ada_c06_neopixel",
+            "pico_ada_c05_rgb",
+            "pico_ada_c10_potentiometer_led",
+            "pico_ada_c04_pwm",
+            "pico_xbsp"
+        ]
+    },
+    {
+        "name": "wiki-engine",
+        "crates": [
+            "wikiada"
+        ]
+    },
+    {
+        "name": "markdown",
+        "crates": [
+            "wikiada",
+            "yass",
+            "mdshow",
+            "wi2wic",
+            "markdown",
+            "list_image",
+            "bbt"
+        ]
+    },
+    {
+        "name": "mediawiki",
+        "crates": [
+            "wikiada",
+            "mdshow"
+        ]
+    },
+    {
+        "name": "dotclear",
+        "crates": [
+            "wikiada",
+            "mdshow"
+        ]
+    },
+    {
+        "name": "html",
+        "crates": [
+            "wikiada",
+            "wi2wic",
+            "bbs_webif",
+            "list_image",
+            "sparrow_templates",
+            "ada_gui"
+        ]
+    },
+    {
+        "name": "renderer",
+        "crates": [
+            "wikiada"
+        ]
+    },
+    {
+        "name": "await",
+        "crates": [
+            "a0b_awaits_astc",
+            "a0b_awaits_armv7m"
+        ]
+    },
+    {
+        "name": "documentation",
+        "crates": [
+            "gnatdoc",
+            "ptf",
+            "libgnatdoc",
+            "x1804",
+            "gnatdoc_bin"
+        ]
+    },
+    {
+        "name": "tools",
+        "crates": [
+            "gnatdoc",
+            "ptf",
+            "gprbuild",
+            "mos6502_create_nop",
+            "gnoga_tools",
+            "a0b_tools",
+            "mos6502_create_reset",
+            "mos6502_create_led",
+            "atari_exe_tools",
+            "scatcdsk_lib",
+            "atari_atr_tools",
+            "hp41cx_tools",
+            "libgnatdoc",
+            "x1804",
+            "swiss_micros_tools",
+            "spdx_tool",
+            "gnatdoc_bin"
+        ]
+    },
+    {
+        "name": "iterators",
+        "crates": [
+            "iterators"
+        ]
+    },
+    {
+        "name": "functional",
+        "crates": [
+            "iterators",
+            "functional",
+            "oherr",
+            "tzif",
+            "optional",
+            "zoneinfo",
+            "hybrid_app_ada",
+            "hybrid_lib_ada",
+            "clara"
+        ]
+    },
+    {
+        "name": "dsa",
+        "crates": [
+            "garlic",
+            "gnatdist_garlic",
+            "adsa"
+        ]
+    },
+    {
+        "name": "distributed",
+        "crates": [
+            "garlic",
+            "gnatdist_garlic",
+            "adsa",
+            "ipfs",
+            "zeromq_ada"
+        ]
+    },
+    {
+        "name": "annex",
+        "crates": [
+            "garlic",
+            "gnatdist_garlic"
+        ]
+    },
+    {
+        "name": "network",
+        "crates": [
+            "garlic",
+            "enet_stm32",
+            "gnatdist_garlic",
+            "mavlink_ardupilotmega_v2",
+            "mavlink_ardupilotmega",
+            "ethernet",
+            "mavlink_common",
+            "zeromq_ada",
+            "sparrow_io",
+            "redis",
+            "mavlink_shared",
+            "mavlink_common_v2",
+            "enet",
+            "smb"
+        ]
+    },
+    {
+        "name": "glade",
+        "crates": [
+            "garlic",
+            "gnatdist_garlic"
+        ]
+    },
+    {
+        "name": "playing-cards",
+        "crates": [
+            "cards"
+        ]
+    },
+    {
+        "name": "deck",
+        "crates": [
+            "cards"
+        ]
+    },
+    {
+        "name": "runtime",
+        "crates": [
+            "light_nrf52840",
+            "light_tasking_nrf52840",
+            "aion",
+            "light_tasking_nrf52832",
+            "light_rp2040",
+            "espidf_gnat_runtime",
+            "light_nrf52833",
+            "embedded_nrf52832",
+            "bare_runtime",
+            "light_rp2350",
+            "embedded_nrf52833",
+            "embedded_rp2350",
+            "light_tasking_stm32g4xx",
+            "embedded_nrf52840",
+            "a0b_tools",
+            "light_tasking_rp2040",
+            "light_tasking_nrf52833",
+            "light_stm32f4xx",
+            "light_stm32f0xx",
+            "light_tasking_stm32f0xx",
+            "light_tasking_rp2350",
+            "light_tasking_stm32f4xx",
+            "embedded_stm32f0xx",
+            "embedded_rp2040",
+            "embedded_stm32g4xx",
+            "embedded_nrf54l_app",
+            "light_tasking_nrf54l_app",
+            "embedded_stm32g0xx",
+            "standard_atomic_ops",
+            "light_stm32g0xx",
+            "embedded_stm32f4xx",
+            "light_tasking_stm32g0xx",
+            "light_nrf52832",
+            "light_nrf54l_app",
+            "light_stm32g4xx"
+        ]
+    },
+    {
+        "name": "graphics",
+        "crates": [
+            "gfx_rasteriser",
+            "orka_opengl",
+            "openglada_images",
+            "asfml",
+            "lace_opengl",
+            "gfx_1bit",
+            "glyph",
+            "cre8or_generic_image_handling_example",
+            "gfx_core",
+            "orka_awt",
+            "labs_solar_system",
+            "cre8or_generic_image_handling",
+            "texcad",
+            "orka",
+            "df_vulkan",
+            "aicwl",
+            "easy_graphics",
+            "globe_3d",
+            "openglada"
+        ]
+    },
+    {
+        "name": "lisp",
+        "crates": [
+            "bbs_lisp",
+            "lispcli"
+        ]
+    },
+    {
+        "name": "lockfree",
+        "crates": [
+            "bbqueue"
+        ]
+    },
+    {
+        "name": "dma",
+        "crates": [
+            "bbqueue",
+            "a0b_stm32f401_dma"
+        ]
+    },
+    {
+        "name": "bipbuffer",
+        "crates": [
+            "bbqueue"
+        ]
+    },
+    {
+        "name": "miscellanea",
+        "crates": [
+            "aaa",
+            "wl_lib"
+        ]
+    },
+    {
+        "name": "utility",
+        "crates": [
+            "aaa",
+            "simple_logging",
+            "uri_ada",
+            "brackelib",
+            "alr2appimage",
+            "wl_lib",
+            "getada"
+        ]
+    },
+    {
+        "name": "cpu-simulator",
+        "crates": [
+            "bbs_simcpu",
+            "simcpucli"
+        ]
+    },
+    {
+        "name": "6502",
+        "crates": [
+            "bbs_simcpu"
+        ]
+    },
+    {
+        "name": "i8080",
+        "crates": [
+            "bbs_simcpu",
+            "blinkenlights"
+        ]
+    },
+    {
+        "name": "i8085",
+        "crates": [
+            "bbs_simcpu"
+        ]
+    },
+    {
+        "name": "z80",
+        "crates": [
+            "bbs_simcpu"
+        ]
+    },
+    {
+        "name": "m68000",
+        "crates": [
+            "bbs_simcpu",
+            "blinkenlights"
+        ]
+    },
+    {
+        "name": "pdp11",
+        "crates": [
+            "bbs_simcpu"
+        ]
+    },
+    {
+        "name": "json",
+        "crates": [
+            "gnatcoll",
+            "yeison",
+            "vss",
+            "sparrow_json",
+            "vss_extra",
+            "matreshka_league",
+            "yeison_12",
+            "lml",
+            "servletada",
+            "servletada_aws",
+            "aor_jsona",
+            "jwt",
+            "servletada_ews",
+            "jula",
+            "utilada",
+            "json",
+            "servletada_unit",
+            "serverfaces"
+        ]
+    },
+    {
+        "name": "email",
+        "crates": [
+            "gnatcoll"
+        ]
+    },
+    {
+        "name": "refcount",
+        "crates": [
+            "gnatcoll"
+        ]
+    },
+    {
+        "name": "vfs",
+        "crates": [
+            "gnatcoll"
+        ]
+    },
+    {
+        "name": "dual-numbers",
+        "crates": [
+            "hnumerics"
+        ]
+    },
+    {
+        "name": "numerics",
+        "crates": [
+            "hnumerics",
+            "specfun",
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "files",
+        "crates": [
+            "controlled_io",
+            "dir_iterators"
+        ]
+    },
+    {
+        "name": "controlled",
+        "crates": [
+            "controlled_io"
+        ]
+    },
+    {
+        "name": "scope",
+        "crates": [
+            "controlled_io"
+        ]
+    },
+    {
+        "name": "binary",
+        "crates": [
+            "controlled_io",
+            "bfdada"
+        ]
+    },
+    {
+        "name": "text",
+        "crates": [
+            "controlled_io",
+            "texts",
+            "vss_text",
+            "vss",
+            "xdiff",
+            "lace",
+            "emojis",
+            "cbsg",
+            "tiny_text",
+            "simple_regex",
+            "septum",
+            "universal_text_file",
+            "hex_format"
+        ]
+    },
+    {
+        "name": "cbor",
+        "crates": [
+            "cbor_ada",
+            "cose_ada"
+        ]
+    },
+    {
+        "name": "rfc8949",
+        "crates": [
+            "cbor_ada"
+        ]
+    },
+    {
+        "name": "serialization",
+        "crates": [
+            "cbor_ada",
+            "msg_pack",
+            "utilada_xml"
+        ]
+    },
+    {
+        "name": "iot",
+        "crates": [
+            "cbor_ada",
+            "coap_spark",
+            "coap_client",
+            "cose_ada"
+        ]
+    },
+    {
+        "name": "verified",
+        "crates": [
+            "cbor_ada",
+            "blake3",
+            "ccsds_ada",
+            "ml_dsa",
+            "sha3",
+            "ml_kem"
+        ]
+    },
+    {
+        "name": "time",
+        "crates": [
+            "a0b_time",
+            "tzif",
+            "a0b_armv7m_systick_clock_timer",
+            "zoneinfo",
+            "matreshka_league",
+            "a0b_armv7m_systick_clock"
+        ]
+    },
+    {
+        "name": "libsimpleio",
+        "crates": [
+            "libsimpleio"
+        ]
+    },
+    {
+        "name": "remoteio",
+        "crates": [
+            "libsimpleio",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "pocketbeagle",
+        "crates": [
+            "libsimpleio"
+        ]
+    },
+    {
+        "name": "adc",
+        "crates": [
+            "libsimpleio",
+            "mcp2221",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "dac",
+        "crates": [
+            "libsimpleio",
+            "mcp2221",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "gpio",
+        "crates": [
+            "libsimpleio",
+            "rpio",
+            "a0b_gpio",
+            "a0b_stm32f401_gpio",
+            "munts_rp2040_lib_embedded",
+            "linux_hal",
+            "a0b_atsam3x8e_gpio",
+            "a0b_stm32g474_gpio",
+            "mcp2221",
+            "espidfada_driver_gpio",
+            "a0b_stm32f2_generic_gpio",
+            "radio_kit",
+            "a0b_stm32g4_gpio",
+            "remoteio",
+            "transport_kit"
+        ]
+    },
+    {
+        "name": "hid",
+        "crates": [
+            "libsimpleio",
+            "usb_embedded"
+        ]
+    },
+    {
+        "name": "i2c",
+        "crates": [
+            "libsimpleio",
+            "linux_hal",
+            "softdev",
+            "mcp9808_i2c",
+            "sparkfun_qwiic_motor_driver",
+            "a0b_atsam3x8e_twi_i2c",
+            "mcp2221",
+            "eeprom_i2c",
+            "a0b_i2c",
+            "ltp_305",
+            "espidf_driver_i2c",
+            "a0b_stm32f401_i2c",
+            "remoteio",
+            "transport_kit"
+        ]
+    },
+    {
+        "name": "motor",
+        "crates": [
+            "libsimpleio",
+            "mcp2221",
+            "tb6612_driver",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "pwm",
+        "crates": [
+            "libsimpleio",
+            "mcp2221",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "sensor",
+        "crates": [
+            "libsimpleio",
+            "bme280",
+            "mcp9808_i2c",
+            "mcp2221",
+            "a0b_sensirion",
+            "qmc5883",
+            "hmc5883",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "servo",
+        "crates": [
+            "libsimpleio",
+            "mcp2221",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "spi",
+        "crates": [
+            "libsimpleio",
+            "linux_hal",
+            "pico_st7789",
+            "st7789",
+            "mcp2221",
+            "remoteio",
+            "transport_kit"
+        ]
+    },
+    {
+        "name": "stepper",
+        "crates": [
+            "libsimpleio",
+            "mcp2221",
+            "remoteio"
+        ]
+    },
+    {
+        "name": "watchdog",
+        "crates": [
+            "libsimpleio",
+            "shall"
+        ]
+    },
+    {
+        "name": "wioe5",
+        "crates": [
+            "libsimpleio",
+            "wioe5_ham1",
+            "wioe5_ham2",
+            "wioe5_p2p"
+        ]
+    },
+    {
+        "name": "ui",
+        "crates": [
+            "cmd_ada",
+            "aicwl"
+        ]
+    },
+    {
+        "name": "command-line",
+        "crates": [
+            "cmd_ada",
+            "adacl_desktop",
+            "parse_args",
+            "clara",
+            "rsfile",
+            "clic",
+            "progress_indicators",
+            "trendy_terminal"
+        ]
+    },
+    {
+        "name": "dotenv",
+        "crates": [
+            "dotenv"
+        ]
+    },
+    {
+        "name": "env",
+        "crates": [
+            "dotenv"
+        ]
+    },
+    {
+        "name": "environment",
+        "crates": [
+            "dotenv"
+        ]
+    },
+    {
+        "name": "variables",
+        "crates": [
+            "dotenv"
+        ]
+    },
+    {
+        "name": "config",
+        "crates": [
+            "dotenv",
+            "ini_files"
+        ]
+    },
+    {
+        "name": "settings",
+        "crates": [
+            "dotenv"
+        ]
+    },
+    {
+        "name": "ipfs",
+        "crates": [
+            "ipfs_cid",
+            "ipfs"
+        ]
+    },
+    {
+        "name": "cid",
+        "crates": [
+            "ipfs_cid",
+            "ipfs"
+        ]
+    },
+    {
+        "name": "multihash",
+        "crates": [
+            "ipfs_cid",
+            "ipfs"
+        ]
+    },
+    {
+        "name": "multibase",
+        "crates": [
+            "ipfs_cid"
+        ]
+    },
+    {
+        "name": "p2p",
+        "crates": [
+            "ipfs_cid"
+        ]
+    },
+    {
+        "name": "azdo",
+        "crates": [
+            "orka_opengl",
+            "orka"
+        ]
+    },
+    {
+        "name": "egl",
+        "crates": [
+            "orka_opengl",
+            "orka_egl",
+            "wayland_egl_ada",
+            "orka_awt",
+            "orka",
+            "wayland_ada_scanner"
+        ]
+    },
+    {
+        "name": "opengl",
+        "crates": [
+            "orka_opengl",
+            "openglada_images",
+            "adagl_gtk3",
+            "asfml",
+            "openglada_text",
+            "openglada_glfw",
+            "orka_egl",
+            "orka_awt",
+            "orka_tools",
+            "orka",
+            "globe_3d",
+            "openglada"
+        ]
+    },
+    {
+        "name": "orka",
+        "crates": [
+            "orka_opengl",
+            "orka_simd",
+            "orka_types",
+            "orka_tensors_gpu",
+            "orka_plugin_archives",
+            "orka_egl",
+            "orka_plugin_terrain",
+            "orka_tools",
+            "orka_tensors_cpu",
+            "orka",
+            "orka_transforms",
+            "orka_plugin_gltf",
+            "orka_numerics",
+            "orka_plugin_atmosphere"
+        ]
+    },
+    {
+        "name": "rendering",
+        "crates": [
+            "orka_opengl",
+            "openglada_images",
+            "openglada_text",
+            "geste",
+            "orka",
+            "globe_3d",
+            "openglada",
+            "freetypeada"
+        ]
+    },
+    {
+        "name": "application",
+        "crates": [
+            "lea",
+            "pager2",
+            "cpuload",
+            "azip",
+            "texcad"
+        ]
+    },
+    {
+        "name": "lea",
+        "crates": [
+            "lea"
+        ]
+    },
+    {
+        "name": "editor",
+        "crates": [
+            "lea",
+            "lsystem_editor",
+            "lined",
+            "swig4ada_gui",
+            "ada_caser"
+        ]
+    },
+    {
+        "name": "hac",
+        "crates": [
+            "lea",
+            "hac"
+        ]
+    },
+    {
+        "name": "handheld",
+        "crates": [
+            "bb_pico_bsp"
+        ]
+    },
+    {
+        "name": "featherwing",
+        "crates": [
+            "bb_pico_bsp"
+        ]
+    },
+    {
+        "name": "atomic",
+        "crates": [
+            "atomic",
+            "standard_atomic_ops"
+        ]
+    },
+    {
+        "name": "coap",
+        "crates": [
+            "coap_spark",
+            "coap_client"
+        ]
+    },
+    {
+        "name": "protocol",
+        "crates": [
+            "coap_spark",
+            "coap_client",
+            "matreshka_soap",
+            "amqp",
+            "redis",
+            "libsap",
+            "protobuf",
+            "adamodbus"
+        ]
+    },
+    {
+        "name": "cipher",
+        "crates": [
+            "raiden"
+        ]
+    },
+    {
+        "name": "minedetector",
+        "crates": [
+            "mine_detector"
+        ]
+    },
+    {
+        "name": "raspberrypi1",
+        "crates": [
+            "muntsos_raspberrypi1"
+        ]
+    },
+    {
+        "name": "inotify",
+        "crates": [
+            "inotify"
+        ]
+    },
+    {
+        "name": "demo",
+        "crates": [
+            "blink_led_blackpill_stm32f401",
+            "blink_led_weact_stm32g474",
+            "hello",
+            "gnoga_demo",
+            "button_led_weact_stm32g474",
+            "libhello",
+            "wi2wic",
+            "button_led_arduino_due",
+            "button_led_blackpill_stm32f401",
+            "blink_led_arduino_due",
+            "avrada_examples",
+            "mage_hat"
+        ]
+    },
+    {
+        "name": "mutation",
+        "crates": [
+            "mutant"
+        ]
+    },
+    {
+        "name": "verification",
+        "crates": [
+            "mutant",
+            "schild_genet_core",
+            "spark_math",
+            "crc_32"
+        ]
+    },
+    {
+        "name": "tool",
+        "crates": [
+            "mutant",
+            "lal_refactor",
+            "gprbuild",
+            "getada",
+            "rsfile",
+            "gnatformat"
+        ]
+    },
+    {
+        "name": "simd",
+        "crates": [
+            "orka_simd",
+            "orka_tensors_cpu"
+        ]
+    },
+    {
+        "name": "sse",
+        "crates": [
+            "orka_simd"
+        ]
+    },
+    {
+        "name": "avx",
+        "crates": [
+            "orka_simd"
+        ]
+    },
+    {
+        "name": "fma",
+        "crates": [
+            "orka_simd"
+        ]
+    },
+    {
+        "name": "f16c",
+        "crates": [
+            "orka_simd"
+        ]
+    },
+    {
+        "name": "oled",
+        "crates": [
+            "sh1107_driver",
+            "gfx_1bit",
+            "glyph"
+        ]
+    },
+    {
+        "name": "sh1107",
+        "crates": [
+            "sh1107_driver"
+        ]
+    },
+    {
+        "name": "display",
+        "crates": [
+            "sh1107_driver",
+            "pico_st7789",
+            "gfx_1bit",
+            "glyph",
+            "st7789"
+        ]
+    },
+    {
+        "name": "midi",
+        "crates": [
+            "rtmidi",
+            "usb_embedded",
+            "midi",
+            "emdee"
+        ]
+    },
+    {
+        "name": "rtmidi",
+        "crates": [
+            "rtmidi"
+        ]
+    },
+    {
+        "name": "zip",
+        "crates": [
+            "dcf",
+            "zipada",
+            "orka_plugin_archives",
+            "zipdcf",
+            "gnatcoll_zlib",
+            "azip"
+        ]
+    },
+    {
+        "name": "document",
+        "crates": [
+            "dcf",
+            "zipdcf"
+        ]
+    },
+    {
+        "name": "container",
+        "crates": [
+            "dcf",
+            "adacl_desktop",
+            "zipdcf",
+            "list_image"
+        ]
+    },
+    {
+        "name": "archive",
+        "crates": [
+            "dcf",
+            "pager2",
+            "zipada",
+            "zipdcf",
+            "azip",
+            "indexed_records"
+        ]
+    },
+    {
+        "name": "soap",
+        "crates": [
+            "matreshka_soap_wsse",
+            "aws",
+            "matreshka_soap",
+            "adalabs_awsi"
+        ]
+    },
+    {
+        "name": "wsse",
+        "crates": [
+            "matreshka_soap_wsse"
+        ]
+    },
+    {
+        "name": "uml",
+        "crates": [
+            "matreshka_amf_mofext",
+            "ado_sqlite",
+            "ado_mysql",
+            "matreshka_amf_utp",
+            "matreshka_amf_ocl",
+            "dynamo",
+            "ado_all",
+            "ado",
+            "matreshka_amf_uml",
+            "matreshka_amf_dd",
+            "matreshka_amf",
+            "ado_postgresql"
+        ]
+    },
+    {
+        "name": "meta",
+        "crates": [
+            "matreshka_amf_mofext",
+            "matreshka_amf_utp",
+            "matreshka_amf_ocl",
+            "matreshka_amf_uml",
+            "matreshka_amf_dd",
+            "matreshka_amf"
+        ]
+    },
+    {
+        "name": "diagram",
+        "crates": [
+            "matreshka_amf_mofext",
+            "matreshka_amf_utp",
+            "matreshka_amf_ocl",
+            "matreshka_amf_uml",
+            "matreshka_amf_dd"
+        ]
+    },
+    {
+        "name": "astronomy",
+        "crates": [
+            "astro",
+            "ephemeris"
+        ]
+    },
+    {
+        "name": "sun",
+        "crates": [
+            "astro",
+            "ephemeris"
+        ]
+    },
+    {
+        "name": "moon",
+        "crates": [
+            "astro",
+            "ephemeris"
+        ]
+    },
+    {
+        "name": "planets",
+        "crates": [
+            "astro",
+            "ephemeris"
+        ]
+    },
+    {
+        "name": "raspberry-pi",
+        "crates": [
+            "rpio"
+        ]
+    },
+    {
+        "name": "bcm2835",
+        "crates": [
+            "rpio"
+        ]
+    },
+    {
+        "name": "usb",
+        "crates": [
+            "usb_embedded",
+            "keynub_licdongle"
+        ]
+    },
+    {
+        "name": "sqlite",
+        "crates": [
+            "sparrow_sqlite",
+            "ado_sqlite",
+            "ado_all",
+            "matreshka_sql_sqlite3",
+            "ada_sqlite3",
+            "gnatcoll_sqlite"
+        ]
+    },
+    {
+        "name": "database",
+        "crates": [
+            "sparrow_sqlite",
+            "lmdb_ada",
+            "matreshka_sql_postgresql",
+            "frostlake",
+            "ado_sqlite",
+            "ado_mysql",
+            "matreshka_sql_firebird",
+            "sparrow_postgres",
+            "db_maker",
+            "dynamo",
+            "ado_all",
+            "redis",
+            "matreshka_sql_sqlite3",
+            "gnatcoll_xref",
+            "ada_sqlite3",
+            "ado",
+            "gnatcoll_sql",
+            "gnatcoll_postgres",
+            "matreshka_sql_oracle",
+            "matreshka_sql_mysql",
+            "matreshka_sql",
+            "gnatcoll_sqlite",
+            "ado_postgresql"
+        ]
+    },
+    {
+        "name": "sql",
+        "crates": [
+            "sparrow_sqlite",
+            "matreshka_sql_postgresql",
+            "frostlake",
+            "ado_sqlite",
+            "ado_mysql",
+            "matreshka_sql_firebird",
+            "sparrow_postgres",
+            "ado_all",
+            "matreshka_sql_sqlite3",
+            "ada_sqlite3",
+            "ado",
+            "gnatcoll_sql",
+            "matreshka_sql_oracle",
+            "matreshka_sql_mysql",
+            "matreshka_sql",
+            "gnatcoll_sqlite",
+            "ado_postgresql"
+        ]
+    },
+    {
+        "name": "sat",
+        "crates": [
+            "adasat"
+        ]
+    },
+    {
+        "name": "solver",
+        "crates": [
+            "adasat"
+        ]
+    },
+    {
+        "name": "theories",
+        "crates": [
+            "adasat"
+        ]
+    },
+    {
+        "name": "learn",
+        "crates": [
+            "adabots"
+        ]
+    },
+    {
+        "name": "ada",
+        "crates": [
+            "adabots",
+            "aion",
+            "lal_refactor",
+            "opencv_geometry",
+            "libadalang2xml",
+            "libgnatformat",
+            "lsystem_editor",
+            "gade",
+            "crdt",
+            "opencv_core",
+            "covex",
+            "neural_kit",
+            "getada",
+            "distance",
+            "radio_kit",
+            "gnatformat",
+            "ada_caser",
+            "adalang_analyzer",
+            "octet_memory_stream",
+            "opencv_imgproc",
+            "transport_kit"
+        ]
+    },
+    {
+        "name": "minecraft",
+        "crates": [
+            "adabots"
+        ]
+    },
+    {
+        "name": "computercraft",
+        "crates": [
+            "adabots"
+        ]
+    },
+    {
+        "name": "robots",
+        "crates": [
+            "adabots"
+        ]
+    },
+    {
+        "name": "teach",
+        "crates": [
+            "adabots"
+        ]
+    },
+    {
+        "name": "children",
+        "crates": [
+            "adabots"
+        ]
+    },
+    {
+        "name": "localization",
+        "crates": [
+            "zblib",
+            "zbtest",
+            "zbmcompile",
+            "zbinfo",
+            "felix"
+        ]
+    },
+    {
+        "name": "l10n",
+        "crates": [
+            "zblib",
+            "zbtest",
+            "zbmcompile",
+            "zbinfo",
+            "felix"
+        ]
+    },
+    {
+        "name": "international",
+        "crates": [
+            "zblib",
+            "zbtest",
+            "zbmcompile",
+            "zbinfo"
+        ]
+    },
+    {
+        "name": "i18n",
+        "crates": [
+            "zblib",
+            "gnatcoll_iconv",
+            "intl",
+            "gettext",
+            "zbtest",
+            "zbmcompile",
+            "zbinfo",
+            "felix",
+            "adacl_eastrings"
+        ]
+    },
+    {
+        "name": "project-euler",
+        "crates": [
+            "euler_tools"
+        ]
+    },
+    {
+        "name": "mathematics",
+        "crates": [
+            "euler_tools",
+            "distance",
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "key-value",
+        "crates": [
+            "lmdb_ada"
+        ]
+    },
+    {
+        "name": "db",
+        "crates": [
+            "matreshka_sql_postgresql",
+            "matreshka_sql_firebird",
+            "matreshka_sql_sqlite3",
+            "matreshka_sql_oracle",
+            "matreshka_sql_mysql",
+            "matreshka_sql"
+        ]
+    },
+    {
+        "name": "postgresql",
+        "crates": [
+            "matreshka_sql_postgresql",
+            "sparrow_postgres",
+            "ado_all",
+            "gnatcoll_postgres",
+            "ado_postgresql"
+        ]
+    },
+    {
+        "name": "driver",
+        "crates": [
+            "frostlake",
+            "bme280",
+            "enet_stm32",
+            "st7789",
+            "ethernet",
+            "tb6612_driver",
+            "espidf_driver_i2c",
+            "qmc5883",
+            "hmc5883",
+            "icm20948"
+        ]
+    },
+    {
+        "name": "frostlake",
+        "crates": [
+            "frostlake"
+        ]
+    },
+    {
+        "name": "snowflake",
+        "crates": [
+            "frostlake",
+            "snowflake"
+        ]
+    },
+    {
+        "name": "xml",
+        "crates": [
+            "matreshka_xml",
+            "ajunitgen",
+            "vss",
+            "libadalang2xml",
+            "vss_extra",
+            "matreshka_league",
+            "utilada_xml",
+            "xia"
+        ]
+    },
+    {
+        "name": "dom",
+        "crates": [
+            "matreshka_xml"
+        ]
+    },
+    {
+        "name": "catalog",
+        "crates": [
+            "matreshka_xml"
+        ]
+    },
+    {
+        "name": "templates",
+        "crates": [
+            "matreshka_xml",
+            "format_strings",
+            "jintp",
+            "sparrow_templates"
+        ]
+    },
+    {
+        "name": "html5",
+        "crates": [
+            "matreshka_xml"
+        ]
+    },
+    {
+        "name": "async",
+        "crates": [
+            "aion"
+        ]
+    },
+    {
+        "name": "concurrency",
+        "crates": [
+            "aion",
+            "cachelines"
+        ]
+    },
+    {
+        "name": "networking",
+        "crates": [
+            "aion",
+            "retold_erasure",
+            "czmq_ada",
+            "schild_genet_core",
+            "ieee_ethernet",
+            "snowflake",
+            "websocket"
+        ]
+    },
+    {
+        "name": "futures",
+        "crates": [
+            "aion"
+        ]
+    },
+    {
+        "name": "reactor",
+        "crates": [
+            "aion"
+        ]
+    },
+    {
+        "name": "observability",
+        "crates": [
+            "aion"
+        ]
+    },
+    {
+        "name": "esp",
+        "crates": [
+            "espidf_nvs_flash",
+            "espidf_event",
+            "espidf_gnat_runtime",
+            "espidf_http_server",
+            "espidfada_timer",
+            "espidf_tinyusb_msc",
+            "espidf_partition",
+            "espidf_tinyusb",
+            "espidf",
+            "espidf_mdns",
+            "espidf_fatfs",
+            "espidf_netif",
+            "espidfada",
+            "espidfada_driver_gpio",
+            "a0b_espidf_timer_clock_timer",
+            "espidf_wear_levelling",
+            "espidf_wifi",
+            "espidf_spiffs",
+            "esp_idf"
+        ]
+    },
+    {
+        "name": "esp32",
+        "crates": [
+            "espidf_nvs_flash",
+            "espidf_event",
+            "espidf_gnat_runtime",
+            "espidf_http_server",
+            "espidfada_timer",
+            "espidf_tinyusb_msc",
+            "espidf_partition",
+            "espidf_tinyusb",
+            "espidf",
+            "espidf_mdns",
+            "espidf_fatfs",
+            "espidf_netif",
+            "espidfada",
+            "espidfada_driver_gpio",
+            "a0b_espidf_timer_clock_timer",
+            "espidf_driver_i2c",
+            "espidf_wear_levelling",
+            "espidf_wifi",
+            "espidf_spiffs"
+        ]
+    },
+    {
+        "name": "espidf",
+        "crates": [
+            "espidf_nvs_flash",
+            "espidf_event",
+            "espidf_gnat_runtime",
+            "espidf_http_server",
+            "espidfada_timer",
+            "espidf_tinyusb_msc",
+            "espidf_partition",
+            "espidf_tinyusb",
+            "espidf",
+            "espidf_mdns",
+            "espidf_fatfs",
+            "espidf_netif",
+            "espidfada",
+            "espidfada_driver_gpio",
+            "a0b_espidf_timer_clock_timer",
+            "espidf_driver_i2c",
+            "espidf_wear_levelling",
+            "espidf_wifi",
+            "espidf_spiffs"
+        ]
+    },
+    {
+        "name": "nvs-flash",
+        "crates": [
+            "espidf_nvs_flash"
+        ]
+    },
+    {
+        "name": "fx",
+        "crates": [
+            "functional"
+        ]
+    },
+    {
+        "name": "either",
+        "crates": [
+            "functional"
+        ]
+    },
+    {
+        "name": "option",
+        "crates": [
+            "functional",
+            "oherr"
+        ]
+    },
+    {
+        "name": "result",
+        "crates": [
+            "functional",
+            "oherr"
+        ]
+    },
+    {
+        "name": "monad",
+        "crates": [
+            "functional",
+            "hybrid_app_ada"
+        ]
+    },
+    {
+        "name": "error-handling",
+        "crates": [
+            "functional",
+            "oherr"
+        ]
+    },
+    {
+        "name": "utf",
+        "crates": [
+            "texts"
+        ]
+    },
+    {
+        "name": "encoding",
+        "crates": [
+            "texts",
+            "zipada",
+            "matreshka_league",
+            "qoi"
+        ]
+    },
+    {
+        "name": "dynamic",
+        "crates": [
+            "uxstrings"
+        ]
+    },
+    {
+        "name": "string",
+        "crates": [
+            "uxstrings",
+            "c_strings",
+            "vss_text",
+            "basalt",
+            "adacl_desktop",
+            "emojis",
+            "distance",
+            "hex_format"
+        ]
+    },
+    {
+        "name": "geohash",
+        "crates": [
+            "leap_grid"
+        ]
+    },
+    {
+        "name": "geospatial",
+        "crates": [
+            "leap_grid",
+            "distance"
+        ]
+    },
+    {
+        "name": "gis",
+        "crates": [
+            "leap_grid",
+            "polyline_settle"
+        ]
+    },
+    {
+        "name": "spatial-index",
+        "crates": [
+            "leap_grid"
+        ]
+    },
+    {
+        "name": "grid",
+        "crates": [
+            "leap_grid"
+        ]
+    },
+    {
+        "name": "filesystem",
+        "crates": [
+            "littlefs"
+        ]
+    },
+    {
+        "name": "flash",
+        "crates": [
+            "littlefs"
+        ]
+    },
+    {
+        "name": "manipulation",
+        "crates": [
+            "rewriters",
+            "rejuvenation"
+        ]
+    },
+    {
+        "name": "transformation",
+        "crates": [
+            "rewriters",
+            "rejuvenation"
+        ]
+    },
+    {
+        "name": "pygamer",
+        "crates": [
+            "shoot_n_loot",
+            "pygamer_bsp",
+            "pygamer_simulator"
+        ]
+    },
+    {
+        "name": "png",
+        "crates": [
+            "png_embed",
+            "image_io",
+            "bar_codes",
+            "gid"
+        ]
+    },
+    {
+        "name": "reed-solomon",
+        "crates": [
+            "retold_erasure"
+        ]
+    },
+    {
+        "name": "erasure-code",
+        "crates": [
+            "retold_erasure"
+        ]
+    },
+    {
+        "name": "fec",
+        "crates": [
+            "retold_erasure"
+        ]
+    },
+    {
+        "name": "storage",
+        "crates": [
+            "retold_erasure",
+            "sparrow_s3",
+            "akt",
+            "gnatcoll_minimal",
+            "awa",
+            "indexed_records",
+            "keystoreada"
+        ]
+    },
+    {
+        "name": "s3",
+        "crates": [
+            "sparrow_s3"
+        ]
+    },
+    {
+        "name": "aws",
+        "crates": [
+            "sparrow_s3",
+            "aws",
+            "adalabs_awsi"
+        ]
+    },
+    {
+        "name": "minio",
+        "crates": [
+            "sparrow_s3"
+        ]
+    },
+    {
+        "name": "compiler",
+        "crates": [
+            "hac"
+        ]
+    },
+    {
+        "name": "virtual-machine",
+        "crates": [
+            "hac"
+        ]
+    },
+    {
+        "name": "native",
+        "crates": [
+            "hac"
+        ]
+    },
+    {
+        "name": "semantic",
+        "crates": [
+            "hac",
+            "semantic_versioning"
+        ]
+    },
+    {
+        "name": "advent-of-code",
+        "crates": [
+            "hac"
+        ]
+    },
+    {
+        "name": "nosql",
+        "crates": [
+            "akt",
+            "keystoreada"
+        ]
+    },
+    {
+        "name": "keyboard",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "mobile",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "programmable",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "tablet",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "macro",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "keypad",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "macropad",
+        "crates": [
+            "keypadder"
+        ]
+    },
+    {
+        "name": "parallelization",
+        "crates": [
+            "workers"
+        ]
+    },
+    {
+        "name": "pool",
+        "crates": [
+            "workers",
+            "lace"
+        ]
+    },
+    {
+        "name": "games",
+        "crates": [
+            "asfml",
+            "sdlada"
+        ]
+    },
+    {
+        "name": "cross-platform",
+        "crates": [
+            "asfml",
+            "sdlada",
+            "honki_tonks_zivilisationen",
+            "termicap",
+            "play_2048",
+            "hp41cx_tools",
+            "swiss_micros_tools"
+        ]
+    },
+    {
+        "name": "multimedia",
+        "crates": [
+            "asfml",
+            "honki_tonks_zivilisationen"
+        ]
+    },
+    {
+        "name": "sfml",
+        "crates": [
+            "asfml",
+            "bingada",
+            "honki_tonks_zivilisationen",
+            "play_2048"
+        ]
+    },
+    {
+        "name": "iconv",
+        "crates": [
+            "gnatcoll_iconv"
+        ]
+    },
+    {
+        "name": "client",
+        "crates": [
+            "coap_client",
+            "rclada",
+            "adalabs_awsi",
+            "redis",
+            "wayland_client_ada",
+            "rclada_examples",
+            "smb",
+            "uarp_sdk",
+            "sparrow_client"
+        ]
+    },
+    {
+        "name": "exti",
+        "crates": [
+            "a0b_stm32f401_gpio",
+            "a0b_stm32g474_gpio",
+            "a0b_exti",
+            "a0b_stm32g4_gpio",
+            "a0b_stm32f2_generic_exti"
+        ]
+    },
+    {
+        "name": "emacs",
+        "crates": [
+            "emacs_wisi",
+            "emacs_gpr_query",
+            "emacs_ada_mode",
+            "emacs_gpr_mode",
+            "emacs_wisitoken_grammar_mode"
+        ]
+    },
+    {
+        "name": "indent",
+        "crates": [
+            "emacs_wisi",
+            "emacs_gpr_mode",
+            "emacs_wisitoken_grammar_mode"
+        ]
+    },
+    {
+        "name": "project",
+        "crates": [
+            "emacs_wisi",
+            "adalabs_gpr_explorer",
+            "gprbuild"
+        ]
+    },
+    {
+        "name": "compile",
+        "crates": [
+            "emacs_wisi"
+        ]
+    },
+    {
+        "name": "xref",
+        "crates": [
+            "emacs_wisi",
+            "emacs_gpr_query",
+            "gnatcoll_xref"
+        ]
+    },
+    {
+        "name": "sha1",
+        "crates": [
+            "sha1"
+        ]
+    },
+    {
+        "name": "asserts",
+        "crates": [
+            "gnatcoll_minimal"
+        ]
+    },
+    {
+        "name": "encoders",
+        "crates": [
+            "gnatcoll_minimal",
+            "utilada"
+        ]
+    },
+    {
+        "name": "stream",
+        "crates": [
+            "gnatcoll_minimal",
+            "octet_memory_stream"
+        ]
+    },
+    {
+        "name": "pdf",
+        "crates": [
+            "apdf",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "adobe",
+        "crates": [
+            "apdf"
+        ]
+    },
+    {
+        "name": "acrobat",
+        "crates": [
+            "apdf"
+        ]
+    },
+    {
+        "name": "gpr",
+        "crates": [
+            "adalabs_gpr_explorer",
+            "gprbuild",
+            "emacs_gpr_mode",
+            "gnatcoll_projects"
+        ]
+    },
+    {
+        "name": "gnat",
+        "crates": [
+            "adalabs_gpr_explorer"
+        ]
+    },
+    {
+        "name": "explorer",
+        "crates": [
+            "adalabs_gpr_explorer"
+        ]
+    },
+    {
+        "name": "raylib",
+        "crates": [
+            "raylib",
+            "suika_programing"
+        ]
+    },
+    {
+        "name": "gamedev",
+        "crates": [
+            "raylib",
+            "cre8or_generic_image_handling_example",
+            "sdlada",
+            "cre8or_generic_image_handling",
+            "chipmunk2d",
+            "tiled_code_gen"
+        ]
+    },
+    {
+        "name": "ros",
+        "crates": [
+            "rclada",
+            "rclada_examples"
+        ]
+    },
+    {
+        "name": "robotics",
+        "crates": [
+            "rclada",
+            "rclada_examples"
+        ]
+    },
+    {
+        "name": "conversion",
+        "crates": [
+            "c_strings",
+            "lml"
+        ]
+    },
+    {
+        "name": "c",
+        "crates": [
+            "c_strings",
+            "lace_swig",
+            "swig4ada_support",
+            "swig4ada"
+        ]
+    },
+    {
+        "name": "linenoise",
+        "crates": [
+            "linenoise_ada"
+        ]
+    },
+    {
+        "name": "readline",
+        "crates": [
+            "linenoise_ada",
+            "gnatcoll_readline"
+        ]
+    },
+    {
+        "name": "line-editing",
+        "crates": [
+            "linenoise_ada"
+        ]
+    },
+    {
+        "name": "humidity",
+        "crates": [
+            "bme280"
+        ]
+    },
+    {
+        "name": "temperature",
+        "crates": [
+            "bme280",
+            "mcp9808_i2c"
+        ]
+    },
+    {
+        "name": "pressure",
+        "crates": [
+            "bme280"
+        ]
+    },
+    {
+        "name": "cli",
+        "crates": [
+            "snow",
+            "covex",
+            "parse_args",
+            "gnatcoll_readline",
+            "clara",
+            "clic"
+        ]
+    },
+    {
+        "name": "console",
+        "crates": [
+            "snow",
+            "aaa_texts",
+            "dummyserver",
+            "printer_toolkit",
+            "cbsg",
+            "pygamer_bsp",
+            "wordle",
+            "wordlelib",
+            "pygamer_simulator",
+            "progress_indicators",
+            "trendy_terminal"
+        ]
+    },
+    {
+        "name": "output",
+        "crates": [
+            "snow"
+        ]
+    },
+    {
+        "name": "utilities",
+        "crates": [
+            "snow",
+            "si_units",
+            "swan"
+        ]
+    },
+    {
+        "name": "base32",
+        "crates": [
+            "base32"
+        ]
+    },
+    {
+        "name": "encoder",
+        "crates": [
+            "base32"
+        ]
+    },
+    {
+        "name": "decoder",
+        "crates": [
+            "base32",
+            "gid"
+        ]
+    },
+    {
+        "name": "codec",
+        "crates": [
+            "base32"
+        ]
+    },
+    {
+        "name": "rest",
+        "crates": [
+            "utilada_curl",
+            "openapi_server",
+            "openai",
+            "servletada",
+            "minirest",
+            "servletada_unit",
+            "openapi"
+        ]
+    },
+    {
+        "name": "microcontroller",
+        "crates": [
+            "munts_rp2040_lib_embedded"
+        ]
+    },
+    {
+        "name": "3d",
+        "crates": [
+            "lace_opengl",
+            "lace_collada",
+            "lace_bullet"
+        ]
+    },
+    {
+        "name": "rts",
+        "crates": [
+            "portable_minimal_ada_rts",
+            "avrada_rts",
+            "avrada_mcu"
+        ]
+    },
+    {
+        "name": "server",
+        "crates": [
+            "aws",
+            "adalabs_awsi",
+            "gnoga",
+            "dummyserver",
+            "sparrow_http",
+            "ews"
+        ]
+    },
+    {
+        "name": "https",
+        "crates": [
+            "aws",
+            "adalabs_awsi",
+            "gnoga",
+            "sparrow_client"
+        ]
+    },
+    {
+        "name": "wsdl",
+        "crates": [
+            "aws"
+        ]
+    },
+    {
+        "name": "ssl",
+        "crates": [
+            "aws",
+            "wolfssl",
+            "gnoga",
+            "tlsada"
+        ]
+    },
+    {
+        "name": "event",
+        "crates": [
+            "espidf_event",
+            "lace"
+        ]
+    },
+    {
+        "name": "nls",
+        "crates": [
+            "intl",
+            "felix"
+        ]
+    },
+    {
+        "name": "logging",
+        "crates": [
+            "simple_logging",
+            "adacl_embedded",
+            "adacl_desktop",
+            "journada",
+            "gnatcoll_syslog",
+            "loga",
+            "utilada",
+            "elogs"
+        ]
+    },
+    {
+        "name": "xdg",
+        "crates": [
+            "xdg_base_dir"
+        ]
+    },
+    {
+        "name": "junit",
+        "crates": [
+            "ajunitgen"
+        ]
+    },
+    {
+        "name": "rx",
+        "crates": [
+            "rxada"
+        ]
+    },
+    {
+        "name": "reactive",
+        "crates": [
+            "rxada"
+        ]
+    },
+    {
+        "name": "reactivex",
+        "crates": [
+            "rxada"
+        ]
+    },
+    {
+        "name": "observer",
+        "crates": [
+            "rxada",
+            "lace"
+        ]
+    },
+    {
+        "name": "mysql",
+        "crates": [
+            "ado_mysql",
+            "ado_all",
+            "matreshka_sql_mysql"
+        ]
+    },
+    {
+        "name": "mariadb",
+        "crates": [
+            "ado_mysql",
+            "ado_all",
+            "matreshka_sql_mysql"
+        ]
+    },
+    {
+        "name": "rpc",
+        "crates": [
+            "matreshka_soap",
+            "adsa",
+            "protobuf"
+        ]
+    },
+    {
+        "name": "llm",
+        "crates": [
+            "df_llama"
+        ]
+    },
+    {
+        "name": "ai",
+        "crates": [
+            "df_llama",
+            "neural_kit",
+            "uarp_sdk"
+        ]
+    },
+    {
+        "name": "llama",
+        "crates": [
+            "df_llama"
+        ]
+    },
+    {
+        "name": "ggml",
+        "crates": [
+            "df_llama"
+        ]
+    },
+    {
+        "name": "ansi",
+        "crates": [
+            "aaa_texts",
+            "bbs_ansiterm",
+            "ansiada"
+        ]
+    },
+    {
+        "name": "tables",
+        "crates": [
+            "aaa_texts"
+        ]
+    },
+    {
+        "name": "adventofada",
+        "crates": [
+            "aoa_22"
+        ]
+    },
+    {
+        "name": "2022",
+        "crates": [
+            "aoa_22"
+        ]
+    },
+    {
+        "name": "realtime",
+        "crates": [
+            "cheddar"
+        ]
+    },
+    {
+        "name": "model",
+        "crates": [
+            "cheddar",
+            "lace_collada",
+            "ocarina_lib"
+        ]
+    },
+    {
+        "name": "analyzer",
+        "crates": [
+            "cheddar"
+        ]
+    },
+    {
+        "name": "hal",
+        "crates": [
+            "linux_hal",
+            "hal",
+            "glyph",
+            "sparkfun_qwiic_motor_driver",
+            "tiny_text",
+            "tb6612_driver"
+        ]
+    },
+    {
+        "name": "smbus",
+        "crates": [
+            "linux_hal"
+        ]
+    },
+    {
+        "name": "pbkdf2",
+        "crates": [
+            "fastpbkdf2_ada",
+            "pbkdf2"
+        ]
+    },
+    {
+        "name": "svd",
+        "crates": [
+            "a0b_stm32f401",
+            "a0b_stm32h723",
+            "a0b_atsam3x8e"
+        ]
+    },
+    {
+        "name": "rust",
+        "crates": [
+            "oherr"
+        ]
+    },
+    {
+        "name": "st7789",
+        "crates": [
+            "pico_st7789"
+        ]
+    },
+    {
+        "name": "pio",
+        "crates": [
+            "pico_st7789"
+        ]
+    },
+    {
+        "name": "buffers",
+        "crates": [
+            "a0b_buffers",
+            "swan"
+        ]
+    },
+    {
+        "name": "resampling",
+        "crates": [
+            "bivouac_resample"
+        ]
+    },
+    {
+        "name": "real-time",
+        "crates": [
+            "bivouac_resample"
+        ]
+    },
+    {
+        "name": "physics",
+        "crates": [
+            "lace_box2d",
+            "df_box2d",
+            "lace_bullet",
+            "suika_programing"
+        ]
+    },
+    {
+        "name": "2d",
+        "crates": [
+            "lace_box2d",
+            "glyph",
+            "honki_tonks_zivilisationen",
+            "suika_programing"
+        ]
+    },
+    {
+        "name": "yaml",
+        "crates": [
+            "yeison",
+            "yamlstar",
+            "yeison_12",
+            "lml",
+            "yamlscript",
+            "tinyaml"
+        ]
+    },
+    {
+        "name": "toml",
+        "crates": [
+            "yeison",
+            "yeison_12",
+            "lml",
+            "toml_slicer"
+        ]
+    },
+    {
+        "name": "containers",
+        "crates": [
+            "yeison",
+            "minimal_containers",
+            "yeison_12",
+            "pragmarc",
+            "stephes_ada_library",
+            "chests"
+        ]
+    },
+    {
+        "name": "geo",
+        "crates": [
+            "geo_coords"
+        ]
+    },
+    {
+        "name": "coordinates",
+        "crates": [
+            "geo_coords"
+        ]
+    },
+    {
+        "name": "latitude",
+        "crates": [
+            "geo_coords"
+        ]
+    },
+    {
+        "name": "longitude",
+        "crates": [
+            "geo_coords"
+        ]
+    },
+    {
+        "name": "distance",
+        "crates": [
+            "geo_coords",
+            "pico_ultrasonic_ranger",
+            "levenshtein_distance",
+            "distance"
+        ]
+    },
+    {
+        "name": "bearing",
+        "crates": [
+            "geo_coords"
+        ]
+    },
+    {
+        "name": "haversine",
+        "crates": [
+            "geo_coords"
+        ]
+    },
+    {
+        "name": "timer",
+        "crates": [
+            "a0b_stm32f401_tim11_timer",
+            "a0b_armv7m_systick_clock_timer",
+            "a0b_timer",
+            "espidfada_timer",
+            "stopwatch",
+            "a0b_atsam3x8e_tc5_timer",
+            "a0b_espidf_timer_clock_timer"
+        ]
+    },
+    {
+        "name": "passwordmaker",
+        "crates": [
+            "password_gen"
+        ]
+    },
+    {
+        "name": "weact",
+        "crates": [
+            "blink_led_weact_stm32g474",
+            "button_led_weact_stm32g474",
+            "light_weact_stm32g474"
+        ]
+    },
+    {
+        "name": "stm32g474",
+        "crates": [
+            "blink_led_weact_stm32g474",
+            "button_led_weact_stm32g474",
+            "light_weact_stm32g474",
+            "a0b_stm32g474",
+            "a0b_stm32g474_gpio"
+        ]
+    },
+    {
+        "name": "gnattest",
+        "crates": [
+            "gnattest",
+            "gnattest_bin"
+        ]
+    },
+    {
+        "name": "ahrs",
+        "crates": [
+            "q30_ahrs"
+        ]
+    },
+    {
+        "name": "imu",
+        "crates": [
+            "q30_ahrs",
+            "icm20948"
+        ]
+    },
+    {
+        "name": "fixed-point",
+        "crates": [
+            "q30_ahrs",
+            "spark_math",
+            "q_elementary"
+        ]
+    },
+    {
+        "name": "hello",
+        "crates": [
+            "hello",
+            "libhello"
+        ]
+    },
+    {
+        "name": "opentelemetry",
+        "crates": [
+            "sparrow_open_telemetry"
+        ]
+    },
+    {
+        "name": "otlp",
+        "crates": [
+            "sparrow_open_telemetry"
+        ]
+    },
+    {
+        "name": "tracing",
+        "crates": [
+            "sparrow_open_telemetry"
+        ]
+    },
+    {
+        "name": "ada1995",
+        "crates": [
+            "b2ssum",
+            "felix"
+        ]
+    },
+    {
+        "name": "hash",
+        "crates": [
+            "b2ssum",
+            "blake2b",
+            "blake2s",
+            "blake3",
+            "libkeccak",
+            "sha3"
+        ]
+    },
+    {
+        "name": "blake2",
+        "crates": [
+            "b2ssum",
+            "blake2b",
+            "blake2s"
+        ]
+    },
+    {
+        "name": "blake2s",
+        "crates": [
+            "b2ssum",
+            "blake2s"
+        ]
+    },
+    {
+        "name": "esp32c3",
+        "crates": [
+            "espidf_gnat_runtime"
+        ]
+    },
+    {
+        "name": "esp32s3",
+        "crates": [
+            "espidf_gnat_runtime"
+        ]
+    },
+    {
+        "name": "xtensa",
+        "crates": [
+            "espidf_gnat_runtime",
+            "esp_idf"
+        ]
+    },
+    {
+        "name": "riscv",
+        "crates": [
+            "espidf_gnat_runtime",
+            "glyph",
+            "esp_idf"
+        ]
+    },
+    {
+        "name": "freertos",
+        "crates": [
+            "espidf_gnat_runtime"
+        ]
+    },
+    {
+        "name": "jorvik",
+        "crates": [
+            "espidf_gnat_runtime"
+        ]
+    },
+    {
+        "name": "arm64",
+        "crates": [
+            "muntsos_raspberrypi4",
+            "muntsos_raspberrypi3",
+            "muntsos_raspberrypi5",
+            "muntsos_aarch64"
+        ]
+    },
+    {
+        "name": "raspberrypi4",
+        "crates": [
+            "muntsos_raspberrypi4"
+        ]
+    },
+    {
+        "name": "trace",
+        "crates": [
+            "adacl_embedded",
+            "adacl_desktop"
+        ]
+    },
+    {
+        "name": "format",
+        "crates": [
+            "format_strings",
+            "universal_text_file",
+            "hex_format",
+            "prettier_ada"
+        ]
+    },
+    {
+        "name": "formatting",
+        "crates": [
+            "format_strings",
+            "libgnatformat",
+            "si_units",
+            "libadalang_tools",
+            "gnatformat_bin",
+            "gnatformat"
+        ]
+    },
+    {
+        "name": "http2",
+        "crates": [
+            "adalabs_awsi"
+        ]
+    },
+    {
+        "name": "http3",
+        "crates": [
+            "adalabs_awsi"
+        ]
+    },
+    {
+        "name": "quic",
+        "crates": [
+            "adalabs_awsi"
+        ]
+    },
+    {
+        "name": "websocket",
+        "crates": [
+            "adalabs_awsi",
+            "websocket"
+        ]
+    },
+    {
+        "name": "smtp",
+        "crates": [
+            "adalabs_awsi"
+        ]
+    },
+    {
+        "name": "nrf51",
+        "crates": [
+            "nrf5x_hal",
+            "microbit_examples",
+            "microbit_bsp"
+        ]
+    },
+    {
+        "name": "nrf52",
+        "crates": [
+            "nrf5x_hal"
+        ]
+    },
+    {
+        "name": "nordic",
+        "crates": [
+            "nrf5x_hal"
+        ]
+    },
+    {
+        "name": "ble",
+        "crates": [
+            "nrf5x_hal"
+        ]
+    },
+    {
+        "name": "refactoring",
+        "crates": [
+            "lal_refactor",
+            "liblal_refactor"
+        ]
+    },
+    {
+        "name": "tls",
+        "crates": [
+            "wolfssl",
+            "tlsada",
+            "sparrow_crypto"
+        ]
+    },
+    {
+        "name": "http-server",
+        "crates": [
+            "espidf_http_server"
+        ]
+    },
+    {
+        "name": "engine",
+        "crates": [
+            "mage",
+            "orka"
+        ]
+    },
+    {
+        "name": "sdl",
+        "crates": [
+            "mage"
+        ]
+    },
+    {
+        "name": "vector",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_transforms",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "matrix",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_transforms",
+            "orka_numerics",
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "ndarray",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "tensor",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "numpy",
+        "crates": [
+            "orka_tensors_gpu",
+            "npy_arrays",
+            "orka_tensors_cpu",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "random",
+        "crates": [
+            "orka_tensors_gpu",
+            "system_random",
+            "xoshiro",
+            "rand_bigints",
+            "orka_tensors_cpu",
+            "rsfile",
+            "image_random",
+            "rand",
+            "orka_numerics",
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "statistics",
+        "crates": [
+            "orka_tensors_gpu",
+            "tempered_digest",
+            "orka_tensors_cpu",
+            "orka_numerics",
+            "mathpaqs",
+            "sciada"
+        ]
+    },
+    {
+        "name": "leastsquares",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "linearalgebra",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "linalg",
+        "crates": [
+            "orka_tensors_gpu",
+            "orka_tensors_cpu",
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "gpu",
+        "crates": [
+            "orka_tensors_gpu",
+            "powerjoular",
+            "df_vulkan",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "gpgpu",
+        "crates": [
+            "orka_tensors_gpu"
+        ]
+    },
+    {
+        "name": "compute",
+        "crates": [
+            "orka_tensors_gpu"
+        ]
+    },
+    {
+        "name": "shaders",
+        "crates": [
+            "orka_tensors_gpu"
+        ]
+    },
+    {
+        "name": "crc",
+        "crates": [
+            "checksum",
+            "libcrc",
+            "crc_32"
+        ]
+    },
+    {
+        "name": "crc32",
+        "crates": [
+            "checksum",
+            "libcrc"
+        ]
+    },
+    {
+        "name": "adler32",
+        "crates": [
+            "checksum"
+        ]
+    },
+    {
+        "name": "redundancy",
+        "crates": [
+            "checksum",
+            "crc_32"
+        ]
+    },
+    {
+        "name": "error",
+        "crates": [
+            "checksum"
+        ]
+    },
+    {
+        "name": "checking",
+        "crates": [
+            "checksum"
+        ]
+    },
+    {
+        "name": "error-checking",
+        "crates": [
+            "checksum",
+            "libcrc"
+        ]
+    },
+    {
+        "name": "semver",
+        "crates": [
+            "semantic_versioning"
+        ]
+    },
+    {
+        "name": "versioning",
+        "crates": [
+            "semantic_versioning"
+        ]
+    },
+    {
+        "name": "lora",
+        "crates": [
+            "wioe5_ham1",
+            "wioe5_ham2",
+            "wioe5_p2p"
+        ]
+    },
+    {
+        "name": "radio",
+        "crates": [
+            "wioe5_ham1",
+            "wioe5_ham2",
+            "wioe5_p2p",
+            "radio_kit"
+        ]
+    },
+    {
+        "name": "wireless",
+        "crates": [
+            "wioe5_ham1",
+            "wioe5_ham2",
+            "wioe5_p2p",
+            "radio_kit"
+        ]
+    },
+    {
+        "name": "ham",
+        "crates": [
+            "wioe5_ham1",
+            "wioe5_ham2"
+        ]
+    },
+    {
+        "name": "firebird",
+        "crates": [
+            "matreshka_sql_firebird"
+        ]
+    },
+    {
+        "name": "ocl",
+        "crates": [
+            "matreshka_amf_ocl"
+        ]
+    },
+    {
+        "name": "gui",
+        "crates": [
+            "gnoga",
+            "df_imgui",
+            "openglada_glfw",
+            "lsystem_editor",
+            "lvgl_ada_simulator",
+            "gwindows",
+            "hexapod_simulation_telemetry",
+            "lvgl_ada",
+            "swig4ada_gui",
+            "ada_gui",
+            "gtkada",
+            "lvgl_ada_examples"
+        ]
+    },
+    {
+        "name": "fonts",
+        "crates": [
+            "openglada_text",
+            "freetypeada"
+        ]
+    },
+    {
+        "name": "cxx",
+        "crates": [
+            "lace_swig",
+            "swig4ada_support",
+            "swig4ada"
+        ]
+    },
+    {
+        "name": "asynchronous",
+        "crates": [
+            "a0b_asynchronous_operations"
+        ]
+    },
+    {
+        "name": "timezone",
+        "crates": [
+            "tzif",
+            "zoneinfo"
+        ]
+    },
+    {
+        "name": "zoneinfo",
+        "crates": [
+            "tzif",
+            "zoneinfo"
+        ]
+    },
+    {
+        "name": "tzif",
+        "crates": [
+            "tzif"
+        ]
+    },
+    {
+        "name": "tzdata",
+        "crates": [
+            "tzif"
+        ]
+    },
+    {
+        "name": "iana",
+        "crates": [
+            "tzif"
+        ]
+    },
+    {
+        "name": "rfc9636",
+        "crates": [
+            "tzif"
+        ]
+    },
+    {
+        "name": "result-monad",
+        "crates": [
+            "tzif",
+            "zoneinfo",
+            "hybrid_lib_ada"
+        ]
+    },
+    {
+        "name": "wayland",
+        "crates": [
+            "wayland_protocols_ada",
+            "wayland_ada_info",
+            "wayland_egl_ada",
+            "orka_awt",
+            "wayland_client_ada",
+            "wayland_cursor_ada",
+            "wayland_ada_scanner"
+        ]
+    },
+    {
+        "name": "protocols",
+        "crates": [
+            "wayland_protocols_ada",
+            "libsap",
+            "slip"
+        ]
+    },
+    {
+        "name": "gprbuild",
+        "crates": [
+            "gprbuild"
+        ]
+    },
+    {
+        "name": "generator",
+        "crates": [
+            "yass",
+            "dynamo",
+            "ayacc",
+            "automate",
+            "protobuf",
+            "aflex",
+            "swig4ada",
+            "libadalang_tools",
+            "are",
+            "ada_pretty",
+            "task_coroutines",
+            "anagram",
+            "wisitoken"
+        ]
+    },
+    {
+        "name": "systick",
+        "crates": [
+            "a0b_armv7m_systick_clock_timer"
+        ]
+    },
+    {
+        "name": "code128",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "msi",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "qr",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "upca",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "ean13",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "bmp",
+        "crates": [
+            "bar_code_drawing",
+            "image_io",
+            "gid"
+        ]
+    },
+    {
+        "name": "pbm",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes",
+            "gid"
+        ]
+    },
+    {
+        "name": "svg",
+        "crates": [
+            "bar_code_drawing",
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "hkdf",
+        "crates": [
+            "hkdf_ada"
+        ]
+    },
+    {
+        "name": "rfc5869",
+        "crates": [
+            "hkdf_ada"
+        ]
+    },
+    {
+        "name": "kdf",
+        "crates": [
+            "hkdf_ada"
+        ]
+    },
+    {
+        "name": "samd51",
+        "crates": [
+            "minisamd51_example",
+            "minisamd51_bsp"
+        ]
+    },
+    {
+        "name": "minisam",
+        "crates": [
+            "minisamd51_example",
+            "minisamd51_bsp"
+        ]
+    },
+    {
+        "name": "yamlstar",
+        "crates": [
+            "yamlstar"
+        ]
+    },
+    {
+        "name": "loader",
+        "crates": [
+            "yamlstar",
+            "yamlscript"
+        ]
+    },
+    {
+        "name": "training",
+        "crates": [
+            "labs_standalone",
+            "labs_solar_system",
+            "labs_radar"
+        ]
+    },
+    {
+        "name": "labs",
+        "crates": [
+            "labs_standalone",
+            "labs_solar_system",
+            "labs_radar"
+        ]
+    },
+    {
+        "name": "algorithmic",
+        "crates": [
+            "labs_standalone"
+        ]
+    },
+    {
+        "name": "quantile",
+        "crates": [
+            "tempered_digest"
+        ]
+    },
+    {
+        "name": "t-digest",
+        "crates": [
+            "tempered_digest"
+        ]
+    },
+    {
+        "name": "streaming",
+        "crates": [
+            "tempered_digest"
+        ]
+    },
+    {
+        "name": "sketch",
+        "crates": [
+            "tempered_digest"
+        ]
+    },
+    {
+        "name": "bignum",
+        "crates": [
+            "cbound_gmp"
+        ]
+    },
+    {
+        "name": "viewer",
+        "crates": [
+            "mdshow"
+        ]
+    },
+    {
+        "name": "table",
+        "crates": [
+            "db_maker"
+        ]
+    },
+    {
+        "name": "zeromq",
+        "crates": [
+            "czmq_ada",
+            "adsa"
+        ]
+    },
+    {
+        "name": "messaging",
+        "crates": [
+            "czmq_ada",
+            "amqp",
+            "zeromq_ada",
+            "axmpp"
+        ]
+    },
+    {
+        "name": "unit",
+        "crates": [
+            "aunit",
+            "trendy_test",
+            "testlog"
+        ]
+    },
+    {
+        "name": "unit-test",
+        "crates": [
+            "aunit",
+            "trendy_test",
+            "testlog"
+        ]
+    },
+    {
+        "name": "bingo",
+        "crates": [
+            "bingada"
+        ]
+    },
+    {
+        "name": "chance",
+        "crates": [
+            "bingada"
+        ]
+    },
+    {
+        "name": "family",
+        "crates": [
+            "bingada"
+        ]
+    },
+    {
+        "name": "sound",
+        "crates": [
+            "bingada",
+            "lookahead_dither",
+            "canberra_ada"
+        ]
+    },
+    {
+        "name": "mcp9808",
+        "crates": [
+            "mcp9808_i2c"
+        ]
+    },
+    {
+        "name": "jinja",
+        "crates": [
+            "jintp"
+        ]
+    },
+    {
+        "name": "jinja2",
+        "crates": [
+            "jintp"
+        ]
+    },
+    {
+        "name": "enet",
+        "crates": [
+            "enet_stm32"
+        ]
+    },
+    {
+        "name": "mos-6502",
+        "crates": [
+            "mos6502_create_nop",
+            "mos6502_create_reset",
+            "mos6502_create_led"
+        ]
+    },
+    {
+        "name": "retrocomputing",
+        "crates": [
+            "mos6502_create_nop",
+            "mos6502_create_reset",
+            "mos6502_create_led",
+            "atari_exe_tools",
+            "atari_atr_tools",
+            "hp41cx_tools",
+            "swiss_micros_tools"
+        ]
+    },
+    {
+        "name": "special-fun",
+        "crates": [
+            "specfun"
+        ]
+    },
+    {
+        "name": "beta-function",
+        "crates": [
+            "specfun"
+        ]
+    },
+    {
+        "name": "gamma-function",
+        "crates": [
+            "specfun"
+        ]
+    },
+    {
+        "name": "beta-incomplete",
+        "crates": [
+            "specfun"
+        ]
+    },
+    {
+        "name": "aarm",
+        "crates": [
+            "hostarm"
+        ]
+    },
+    {
+        "name": "reference",
+        "crates": [
+            "hostarm"
+        ]
+    },
+    {
+        "name": "manual",
+        "crates": [
+            "hostarm"
+        ]
+    },
+    {
+        "name": "ada202y",
+        "crates": [
+            "hostarm"
+        ]
+    },
+    {
+        "name": "opencv",
+        "crates": [
+            "opencv_geometry",
+            "opencv_core",
+            "opencv_imgproc"
+        ]
+    },
+    {
+        "name": "dither",
+        "crates": [
+            "lookahead_dither"
+        ]
+    },
+    {
+        "name": "quantization",
+        "crates": [
+            "lookahead_dither"
+        ]
+    },
+    {
+        "name": "armv7m",
+        "crates": [
+            "a0b_awaits_armv7m",
+            "a0b_armv7m",
+            "a0b_armv7m_systick_clock"
+        ]
+    },
+    {
+        "name": "base64",
+        "crates": [
+            "base64",
+            "sparrow_core"
+        ]
+    },
+    {
+        "name": "reuse",
+        "crates": [
+            "proven_components",
+            "scatcdsk_lib"
+        ]
+    },
+    {
+        "name": "components",
+        "crates": [
+            "proven_components"
+        ]
+    },
+    {
+        "name": "proof",
+        "crates": [
+            "proven_components",
+            "blake2b"
+        ]
+    },
+    {
+        "name": "spawn",
+        "crates": [
+            "ashell_safe",
+            "ashell",
+            "spoon"
+        ]
+    },
+    {
+        "name": "os",
+        "crates": [
+            "ashell_safe",
+            "ashell",
+            "vss_extra"
+        ]
+    },
+    {
+        "name": "command",
+        "crates": [
+            "ashell_safe",
+            "ashell"
+        ]
+    },
+    {
+        "name": "process",
+        "crates": [
+            "ashell_safe",
+            "ashell",
+            "spoon",
+            "cpuload",
+            "spawn",
+            "spawn_glib"
+        ]
+    },
+    {
+        "name": "synthesis",
+        "crates": [
+            "tresses"
+        ]
+    },
+    {
+        "name": "3dprint",
+        "crates": [
+            "lithophane"
+        ]
+    },
+    {
+        "name": "lithophane",
+        "crates": [
+            "lithophane"
+        ]
+    },
+    {
+        "name": "lithography",
+        "crates": [
+            "lithophane"
+        ]
+    },
+    {
+        "name": "stl",
+        "crates": [
+            "lithophane"
+        ]
+    },
+    {
+        "name": "3mf",
+        "crates": [
+            "lithophane"
+        ]
+    },
+    {
+        "name": "devices",
+        "crates": [
+            "bbs_embed_linux"
+        ]
+    },
+    {
+        "name": "hardware",
+        "crates": [
+            "bbs_embed_linux",
+            "keynub_licdongle",
+            "blinkenlights"
+        ]
+    },
+    {
+        "name": "optional",
+        "crates": [
+            "optional"
+        ]
+    },
+    {
+        "name": "cgi",
+        "crates": [
+            "matreshka_fastcgi"
+        ]
+    },
+    {
+        "name": "sha2",
+        "crates": [
+            "sha2"
+        ]
+    },
+    {
+        "name": "queue",
+        "crates": [
+            "basalt",
+            "brackelib",
+            "rabbitmq"
+        ]
+    },
+    {
+        "name": "stack",
+        "crates": [
+            "basalt",
+            "brackelib"
+        ]
+    },
+    {
+        "name": "utils",
+        "crates": [
+            "basalt",
+            "press_utils",
+            "resources"
+        ]
+    },
+    {
+        "name": "template",
+        "crates": [
+            "vss",
+            "hybrid_lib_ada",
+            "mold_lib",
+            "mold"
+        ]
+    },
+    {
+        "name": "requirements",
+        "crates": [
+            "shall"
+        ]
+    },
+    {
+        "name": "safety",
+        "crates": [
+            "shall",
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "monitoring",
+        "crates": [
+            "shall",
+            "cpuload",
+            "powerjoular",
+            "prometheus"
+        ]
+    },
+    {
+        "name": "debounce",
+        "crates": [
+            "shall"
+        ]
+    },
+    {
+        "name": "plc",
+        "crates": [
+            "shall"
+        ]
+    },
+    {
+        "name": "control",
+        "crates": [
+            "shall",
+            "webdriver"
+        ]
+    },
+    {
+        "name": "zip64",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "lossless",
+        "crates": [
+            "zipada",
+            "gid"
+        ]
+    },
+    {
+        "name": "compression",
+        "crates": [
+            "zipada",
+            "gnatcoll_lzma",
+            "lzmada",
+            "z_compression",
+            "gnatcoll_zlib",
+            "indexed_records"
+        ]
+    },
+    {
+        "name": "decompression",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "decoding",
+        "crates": [
+            "zipada",
+            "gid"
+        ]
+    },
+    {
+        "name": "lz77",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "deflate",
+        "crates": [
+            "zipada",
+            "z_compression",
+            "gnatcoll_zlib"
+        ]
+    },
+    {
+        "name": "lzma",
+        "crates": [
+            "zipada",
+            "gnatcoll_lzma",
+            "utilada_lzma",
+            "lzmada"
+        ]
+    },
+    {
+        "name": "ppmd",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "bwt",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "bzip2",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "lzw",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "shrink",
+        "crates": [
+            "zipada"
+        ]
+    },
+    {
+        "name": "tinyusb",
+        "crates": [
+            "espidf_tinyusb_msc",
+            "espidf_tinyusb"
+        ]
+    },
+    {
+        "name": "cache",
+        "crates": [
+            "cachelines",
+            "sparrow_valkey"
+        ]
+    },
+    {
+        "name": "performance",
+        "crates": [
+            "cachelines",
+            "emdee",
+            "bit_sets"
+        ]
+    },
+    {
+        "name": "systems",
+        "crates": [
+            "cachelines"
+        ]
+    },
+    {
+        "name": "legacy",
+        "crates": [
+            "dg_loada",
+            "simh_tapes"
+        ]
+    },
+    {
+        "name": "recovering-data",
+        "crates": [
+            "dg_loada"
+        ]
+    },
+    {
+        "name": "dg",
+        "crates": [
+            "dg_loada"
+        ]
+    },
+    {
+        "name": "data-general",
+        "crates": [
+            "dg_loada"
+        ]
+    },
+    {
+        "name": "aos-vs",
+        "crates": [
+            "dg_loada"
+        ]
+    },
+    {
+        "name": "sprite",
+        "crates": [
+            "geste"
+        ]
+    },
+    {
+        "name": "ellipse",
+        "crates": [
+            "conic_fit"
+        ]
+    },
+    {
+        "name": "fitting",
+        "crates": [
+            "conic_fit"
+        ]
+    },
+    {
+        "name": "projection",
+        "crates": [
+            "conic_fit"
+        ]
+    },
+    {
+        "name": "drone",
+        "crates": [
+            "mavlink_ardupilotmega_v2",
+            "mavlink_ardupilotmega",
+            "mavlink_common",
+            "mavlink_shared",
+            "mavlink_common_v2"
+        ]
+    },
+    {
+        "name": "tp7",
+        "crates": [
+            "tp7_gnoga",
+            "tp7_gnoga_examples"
+        ]
+    },
+    {
+        "name": "p2ada",
+        "crates": [
+            "tp7_gnoga",
+            "tp7_gnoga_examples"
+        ]
+    },
+    {
+        "name": "imgui",
+        "crates": [
+            "df_imgui"
+        ]
+    },
+    {
+        "name": "cimgui",
+        "crates": [
+            "df_imgui"
+        ]
+    },
+    {
+        "name": "cre8or",
+        "crates": [
+            "cre8or_generic_image_handling_example",
+            "cre8or_generic_image_handling"
+        ]
+    },
+    {
+        "name": "images",
+        "crates": [
+            "cre8or_generic_image_handling_example",
+            "cre8or_generic_image_handling"
+        ]
+    },
+    {
+        "name": "pictures",
+        "crates": [
+            "cre8or_generic_image_handling_example",
+            "cre8or_generic_image_handling"
+        ]
+    },
+    {
+        "name": "example",
+        "crates": [
+            "cre8or_generic_image_handling_example",
+            "hybrid_app_ada"
+        ]
+    },
+    {
+        "name": "stb",
+        "crates": [
+            "cre8or_generic_image_handling_example",
+            "cre8or_generic_image_handling",
+            "df_stb"
+        ]
+    },
+    {
+        "name": "stb-images",
+        "crates": [
+            "cre8or_generic_image_handling_example",
+            "cre8or_generic_image_handling"
+        ]
+    },
+    {
+        "name": "glfw",
+        "crates": [
+            "openglada_glfw"
+        ]
+    },
+    {
+        "name": "partition",
+        "crates": [
+            "espidf_partition"
+        ]
+    },
+    {
+        "name": "atsam3x8e",
+        "crates": [
+            "a0b_atsam3x8e_gpio",
+            "light_arduino_due",
+            "a0b_atsam3x8e_twi_i2c",
+            "a0b_atsam3x8e_tc5_timer",
+            "a0b_atsam3x8e"
+        ]
+    },
+    {
+        "name": "sam3x8e",
+        "crates": [
+            "a0b_atsam3x8e_gpio",
+            "light_arduino_due",
+            "a0b_atsam3x8e_tc5_timer",
+            "a0b_atsam3x8e"
+        ]
+    },
+    {
+        "name": "arduino",
+        "crates": [
+            "a0b_atsam3x8e_gpio",
+            "light_arduino_due",
+            "a0b_atsam3x8e_twi_i2c",
+            "button_led_arduino_due",
+            "a0b_atsam3x8e_tc5_timer",
+            "a0b_atsam3x8e",
+            "blink_led_arduino_due"
+        ]
+    },
+    {
+        "name": "due",
+        "crates": [
+            "a0b_atsam3x8e_gpio",
+            "light_arduino_due",
+            "a0b_atsam3x8e_twi_i2c",
+            "button_led_arduino_due",
+            "a0b_atsam3x8e_tc5_timer",
+            "a0b_atsam3x8e",
+            "blink_led_arduino_due"
+        ]
+    },
+    {
+        "name": "directories",
+        "crates": [
+            "ashell"
+        ]
+    },
+    {
+        "name": "gtkada",
+        "crates": [
+            "ppa_gtkada",
+            "lsystem_editor"
+        ]
+    },
+    {
+        "name": "algebra",
+        "crates": [
+            "lace_math",
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "geometry",
+        "crates": [
+            "lace_math",
+            "cgk",
+            "polyline_settle"
+        ]
+    },
+    {
+        "name": "posix",
+        "crates": [
+            "spoon",
+            "florist_blady"
+        ]
+    },
+    {
+        "name": "annex-e",
+        "crates": [
+            "adsa"
+        ]
+    },
+    {
+        "name": "racw",
+        "crates": [
+            "adsa"
+        ]
+    },
+    {
+        "name": "gnatdist",
+        "crates": [
+            "adsa"
+        ]
+    },
+    {
+        "name": "dcf",
+        "crates": [
+            "orka_plugin_archives"
+        ]
+    },
+    {
+        "name": "ncurses",
+        "crates": [
+            "ncursesada"
+        ]
+    },
+    {
+        "name": "rate-limit",
+        "crates": [
+            "ratelimit"
+        ]
+    },
+    {
+        "name": "throttling",
+        "crates": [
+            "ratelimit"
+        ]
+    },
+    {
+        "name": "token-bucket",
+        "crates": [
+            "ratelimit"
+        ]
+    },
+    {
+        "name": "raspberrypi3",
+        "crates": [
+            "muntsos_raspberrypi3"
+        ]
+    },
+    {
+        "name": "signature",
+        "crates": [
+            "adare_dilithium5"
+        ]
+    },
+    {
+        "name": "pqc",
+        "crates": [
+            "adare_dilithium5",
+            "adare_hqc256"
+        ]
+    },
+    {
+        "name": "ppm",
+        "crates": [
+            "image_io",
+            "easy_graphics",
+            "gid"
+        ]
+    },
+    {
+        "name": "qoi",
+        "crates": [
+            "image_io",
+            "qoi",
+            "gid"
+        ]
+    },
+    {
+        "name": "gif",
+        "crates": [
+            "image_io",
+            "easy_graphics",
+            "gid"
+        ]
+    },
+    {
+        "name": "jpg",
+        "crates": [
+            "image_io",
+            "gid"
+        ]
+    },
+    {
+        "name": "pnm",
+        "crates": [
+            "image_io",
+            "gid"
+        ]
+    },
+    {
+        "name": "tga",
+        "crates": [
+            "image_io",
+            "gid"
+        ]
+    },
+    {
+        "name": "threefish256",
+        "crates": [
+            "encryption_utilities"
+        ]
+    },
+    {
+        "name": "threefish512",
+        "crates": [
+            "encryption_utilities"
+        ]
+    },
+    {
+        "name": "threefish1024",
+        "crates": [
+            "encryption_utilities"
+        ]
+    },
+    {
+        "name": "xor",
+        "crates": [
+            "encryption_utilities"
+        ]
+    },
+    {
+        "name": "sorting",
+        "crates": [
+            "partord",
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "mpfr",
+        "crates": [
+            "admpfr"
+        ]
+    },
+    {
+        "name": "floating-point",
+        "crates": [
+            "admpfr"
+        ]
+    },
+    {
+        "name": "users",
+        "crates": [
+            "awa_unit",
+            "awa"
+        ]
+    },
+    {
+        "name": "jobs",
+        "crates": [
+            "awa_unit",
+            "awa"
+        ]
+    },
+    {
+        "name": "vss",
+        "crates": [
+            "vss_extra"
+        ]
+    },
+    {
+        "name": "api",
+        "crates": [
+            "openapi_server",
+            "openai",
+            "win32ada",
+            "uarp_sdk",
+            "openapi"
+        ]
+    },
+    {
+        "name": "openapi",
+        "crates": [
+            "openapi_server",
+            "openai",
+            "uarp_sdk",
+            "openapi"
+        ]
+    },
+    {
+        "name": "lib",
+        "crates": [
+            "libgnatformat"
+        ]
+    },
+    {
+        "name": "microbit",
+        "crates": [
+            "microbit_examples",
+            "microbit_bsp"
+        ]
+    },
+    {
+        "name": "forth",
+        "crates": [
+            "anteforth"
+        ]
+    },
+    {
+        "name": "vm",
+        "crates": [
+            "anteforth"
+        ]
+    },
+    {
+        "name": "duration",
+        "crates": [
+            "zoneinfo"
+        ]
+    },
+    {
+        "name": "hexagonal",
+        "crates": [
+            "zoneinfo",
+            "hybrid_app_ada",
+            "hybrid_lib_ada"
+        ]
+    },
+    {
+        "name": "ddd",
+        "crates": [
+            "zoneinfo",
+            "hybrid_app_ada",
+            "hybrid_lib_ada"
+        ]
+    },
+    {
+        "name": "clean",
+        "crates": [
+            "zoneinfo",
+            "hybrid_app_ada",
+            "hybrid_lib_ada"
+        ]
+    },
+    {
+        "name": "byte",
+        "crates": [
+            "byteflippers",
+            "octet_memory_stream"
+        ]
+    },
+    {
+        "name": "endian",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "flip",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "swap",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "msb",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "lsb",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "big-endian",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "little-endian",
+        "crates": [
+            "byteflippers"
+        ]
+    },
+    {
+        "name": "exception",
+        "crates": [
+            "exsytrawo"
+        ]
+    },
+    {
+        "name": "symbolic",
+        "crates": [
+            "exsytrawo"
+        ]
+    },
+    {
+        "name": "traceback",
+        "crates": [
+            "exsytrawo"
+        ]
+    },
+    {
+        "name": "openai",
+        "crates": [
+            "openai"
+        ]
+    },
+    {
+        "name": "zfp",
+        "crates": [
+            "startup_gen",
+            "elogs"
+        ]
+    },
+    {
+        "name": "gtk3",
+        "crates": [
+            "lsystem_editor"
+        ]
+    },
+    {
+        "name": "l-systems",
+        "crates": [
+            "lsystem_editor"
+        ]
+    },
+    {
+        "name": "l-system",
+        "crates": [
+            "lsystem_editor"
+        ]
+    },
+    {
+        "name": "make",
+        "crates": [
+            "gnoga_tools"
+        ]
+    },
+    {
+        "name": "system",
+        "crates": [
+            "system_random",
+            "endianness",
+            "sysinfo"
+        ]
+    },
+    {
+        "name": "msgpack",
+        "crates": [
+            "msg_pack"
+        ]
+    },
+    {
+        "name": "messagepack",
+        "crates": [
+            "msg_pack"
+        ]
+    },
+    {
+        "name": "msg-pack",
+        "crates": [
+            "msg_pack"
+        ]
+    },
+    {
+        "name": "chat",
+        "crates": [
+            "weechat_ada"
+        ]
+    },
+    {
+        "name": "irc",
+        "crates": [
+            "weechat_ada"
+        ]
+    },
+    {
+        "name": "weechat",
+        "crates": [
+            "weechat_ada"
+        ]
+    },
+    {
+        "name": "framebuffer",
+        "crates": [
+            "st7789"
+        ]
+    },
+    {
+        "name": "bitmap",
+        "crates": [
+            "st7789",
+            "adl_middleware",
+            "tiny_text",
+            "gid"
+        ]
+    },
+    {
+        "name": "amqp",
+        "crates": [
+            "amqp",
+            "rabbitmq"
+        ]
+    },
+    {
+        "name": "rabbitmq",
+        "crates": [
+            "amqp",
+            "rabbitmq"
+        ]
+    },
+    {
+        "name": "mdns",
+        "crates": [
+            "espidf_mdns"
+        ]
+    },
+    {
+        "name": "gameboy",
+        "crates": [
+            "gade"
+        ]
+    },
+    {
+        "name": "emulator",
+        "crates": [
+            "gade",
+            "dashera"
+        ]
+    },
+    {
+        "name": "smart-pointer",
+        "crates": [
+            "adacl_desktop"
+        ]
+    },
+    {
+        "name": "cpu",
+        "crates": [
+            "cpuload",
+            "powerjoular",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "windows",
+        "crates": [
+            "cpuload",
+            "win32ada",
+            "powerjoular",
+            "termicap",
+            "orka_awt",
+            "gwindows",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "macos",
+        "crates": [
+            "cpuload",
+            "powerjoular",
+            "termicap",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "freebsd",
+        "crates": [
+            "cpuload",
+            "powerjoular",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "usage",
+        "crates": [
+            "cpuload"
+        ]
+    },
+    {
+        "name": "load",
+        "crates": [
+            "cpuload"
+        ]
+    },
+    {
+        "name": "sax",
+        "crates": [
+            "matreshka_league"
+        ]
+    },
+    {
+        "name": "crdt",
+        "crates": [
+            "crdt"
+        ]
+    },
+    {
+        "name": "uri",
+        "crates": [
+            "uri_ada",
+            "uri_mime"
+        ]
+    },
+    {
+        "name": "url",
+        "crates": [
+            "uri_ada",
+            "uri_mime"
+        ]
+    },
+    {
+        "name": "blake2b",
+        "crates": [
+            "blake2b"
+        ]
+    },
+    {
+        "name": "crypto",
+        "crates": [
+            "blake2b",
+            "paymos"
+        ]
+    },
+    {
+        "name": "diff",
+        "crates": [
+            "xdiff"
+        ]
+    },
+    {
+        "name": "password",
+        "crates": [
+            "get_password"
+        ]
+    },
+    {
+        "name": "echo",
+        "crates": [
+            "get_password"
+        ]
+    },
+    {
+        "name": "textio",
+        "crates": [
+            "get_password"
+        ]
+    },
+    {
+        "name": "replace",
+        "crates": [
+            "adacl_sar",
+            "vanilla"
+        ]
+    },
+    {
+        "name": "lsp",
+        "crates": [
+            "ada_language_server"
+        ]
+    },
+    {
+        "name": "vscode",
+        "crates": [
+            "ada_language_server"
+        ]
+    },
+    {
+        "name": "avr",
+        "crates": [
+            "avrada_lib",
+            "avrada_rts",
+            "avrada_examples",
+            "avrada_mcu"
+        ]
+    },
+    {
+        "name": "ada1987",
+        "crates": [
+            "avltrees",
+            "blake2s"
+        ]
+    },
+    {
+        "name": "data-structures",
+        "crates": [
+            "avltrees"
+        ]
+    },
+    {
+        "name": "java",
+        "crates": [
+            "j2ada",
+            "file_formats_java_class"
+        ]
+    },
+    {
+        "name": "translator",
+        "crates": [
+            "j2ada"
+        ]
+    },
+    {
+        "name": "dir",
+        "crates": [
+            "dir_iterators"
+        ]
+    },
+    {
+        "name": "walk",
+        "crates": [
+            "dir_iterators"
+        ]
+    },
+    {
+        "name": "wiki",
+        "crates": [
+            "wi2wic",
+            "awa"
+        ]
+    },
+    {
+        "name": "launch",
+        "crates": [
+            "spawn",
+            "spawn_glib"
+        ]
+    },
+    {
+        "name": "pipe",
+        "crates": [
+            "spawn",
+            "spawn_glib"
+        ]
+    },
+    {
+        "name": "portable",
+        "crates": [
+            "sdlada"
+        ]
+    },
+    {
+        "name": "motor-driver",
+        "crates": [
+            "sparkfun_qwiic_motor_driver"
+        ]
+    },
+    {
+        "name": "sparkfun",
+        "crates": [
+            "sparkfun_qwiic_motor_driver"
+        ]
+    },
+    {
+        "name": "mime",
+        "crates": [
+            "uri_mime"
+        ]
+    },
+    {
+        "name": "media-type",
+        "crates": [
+            "uri_mime"
+        ]
+    },
+    {
+        "name": "arrays",
+        "crates": [
+            "npy_arrays"
+        ]
+    },
+    {
+        "name": "binary-io",
+        "crates": [
+            "npy_arrays"
+        ]
+    },
+    {
+        "name": "icalendar",
+        "crates": [
+            "gated_rrule"
+        ]
+    },
+    {
+        "name": "rrule",
+        "crates": [
+            "gated_rrule"
+        ]
+    },
+    {
+        "name": "rfc5545",
+        "crates": [
+            "gated_rrule"
+        ]
+    },
+    {
+        "name": "calendar",
+        "crates": [
+            "gated_rrule"
+        ]
+    },
+    {
+        "name": "scheduling",
+        "crates": [
+            "gated_rrule"
+        ]
+    },
+    {
+        "name": "hypervisor",
+        "crates": [
+            "hirtos_separation_kernel"
+        ]
+    },
+    {
+        "name": "emoji",
+        "crates": [
+            "umwi",
+            "emojis"
+        ]
+    },
+    {
+        "name": "emoticon",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "monospace",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "east",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "asian",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "width",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "grapheme",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "cluster",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "combining",
+        "crates": [
+            "umwi"
+        ]
+    },
+    {
+        "name": "jupyter",
+        "crates": [
+            "jupyter_kernel"
+        ]
+    },
+    {
+        "name": "notebook",
+        "crates": [
+            "jupyter_kernel"
+        ]
+    },
+    {
+        "name": "kernel",
+        "crates": [
+            "jupyter_kernel"
+        ]
+    },
+    {
+        "name": "gettext",
+        "crates": [
+            "gettext"
+        ]
+    },
+    {
+        "name": "mdio",
+        "crates": [
+            "ethernet"
+        ]
+    },
+    {
+        "name": "smi",
+        "crates": [
+            "ethernet"
+        ]
+    },
+    {
+        "name": "miim",
+        "crates": [
+            "ethernet"
+        ]
+    },
+    {
+        "name": "phy",
+        "crates": [
+            "ethernet",
+            "ieee_ethernet"
+        ]
+    },
+    {
+        "name": "parsers",
+        "crates": [
+            "schild_genet_core"
+        ]
+    },
+    {
+        "name": "p256",
+        "crates": [
+            "p256_ada"
+        ]
+    },
+    {
+        "name": "ecdsa",
+        "crates": [
+            "p256_ada"
+        ]
+    },
+    {
+        "name": "es256",
+        "crates": [
+            "p256_ada"
+        ]
+    },
+    {
+        "name": "nist",
+        "crates": [
+            "p256_ada"
+        ]
+    },
+    {
+        "name": "secp256r1",
+        "crates": [
+            "p256_ada"
+        ]
+    },
+    {
+        "name": "currency",
+        "crates": [
+            "cashe"
+        ]
+    },
+    {
+        "name": "money",
+        "crates": [
+            "cashe"
+        ]
+    },
+    {
+        "name": "decimal",
+        "crates": [
+            "cashe"
+        ]
+    },
+    {
+        "name": "finance",
+        "crates": [
+            "cashe"
+        ]
+    },
+    {
+        "name": "cards",
+        "crates": [
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "conversions",
+        "crates": [
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "datastructures",
+        "crates": [
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "encryption",
+        "crates": [
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "matching",
+        "crates": [
+            "pragmarc",
+            "aho_corasick"
+        ]
+    },
+    {
+        "name": "randomness",
+        "crates": [
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "taskcom",
+        "crates": [
+            "pragmarc"
+        ]
+    },
+    {
+        "name": "tty",
+        "crates": [
+            "pragmarc",
+            "io_utils",
+            "termicap",
+            "clic"
+        ]
+    },
+    {
+        "name": "callbacks",
+        "crates": [
+            "a0b_callbacks"
+        ]
+    },
+    {
+        "name": "greeter",
+        "crates": [
+            "hybrid_lib_ada"
+        ]
+    },
+    {
+        "name": "raspberrypi5",
+        "crates": [
+            "muntsos_raspberrypi5"
+        ]
+    },
+    {
+        "name": "synth",
+        "crates": [
+            "noise_nugget_sdk",
+            "virtapu"
+        ]
+    },
+    {
+        "name": "log",
+        "crates": [
+            "journada",
+            "elogs"
+        ]
+    },
+    {
+        "name": "vt100",
+        "crates": [
+            "journada",
+            "bbs_ansiterm",
+            "trendy_terminal"
+        ]
+    },
+    {
+        "name": "7z",
+        "crates": [
+            "gnatcoll_lzma"
+        ]
+    },
+    {
+        "name": "7zip",
+        "crates": [
+            "gnatcoll_lzma"
+        ]
+    },
+    {
+        "name": "python",
+        "crates": [
+            "gnatcoll_python3",
+            "gnatcoll_python"
+        ]
+    },
+    {
+        "name": "python3",
+        "crates": [
+            "gnatcoll_python3"
+        ]
+    },
+    {
+        "name": "braille",
+        "crates": [
+            "braillart"
+        ]
+    },
+    {
+        "name": "art",
+        "crates": [
+            "braillart"
+        ]
+    },
+    {
+        "name": "ascii",
+        "crates": [
+            "braillart"
+        ]
+    },
+    {
+        "name": "florist",
+        "crates": [
+            "florist_blady"
+        ]
+    },
+    {
+        "name": "fatfs",
+        "crates": [
+            "espidf_fatfs"
+        ]
+    },
+    {
+        "name": "car",
+        "crates": [
+            "ipfs"
+        ]
+    },
+    {
+        "name": "unixfs",
+        "crates": [
+            "ipfs"
+        ]
+    },
+    {
+        "name": "gateway",
+        "crates": [
+            "ipfs"
+        ]
+    },
+    {
+        "name": "spdx",
+        "crates": [
+            "spdx",
+            "spdx_tool"
+        ]
+    },
+    {
+        "name": "license",
+        "crates": [
+            "spdx",
+            "spdx_tool"
+        ]
+    },
+    {
+        "name": "aarch64",
+        "crates": [
+            "aarch64_baremetal_ada",
+            "muntsos_aarch64"
+        ]
+    },
+    {
+        "name": "magtape",
+        "crates": [
+            "simh_tapes"
+        ]
+    },
+    {
+        "name": "magnetic",
+        "crates": [
+            "simh_tapes"
+        ]
+    },
+    {
+        "name": "tape",
+        "crates": [
+            "simh_tapes"
+        ]
+    },
+    {
+        "name": "emulation",
+        "crates": [
+            "simh_tapes"
+        ]
+    },
+    {
+        "name": "simulation",
+        "crates": [
+            "simh_tapes",
+            "df_box2d",
+            "blinkenlights"
+        ]
+    },
+    {
+        "name": "adt",
+        "crates": [
+            "brackelib"
+        ]
+    },
+    {
+        "name": "appimage",
+        "crates": [
+            "alr2appimage"
+        ]
+    },
+    {
+        "name": "deb",
+        "crates": [
+            "alr2appimage"
+        ]
+    },
+    {
+        "name": "rpm",
+        "crates": [
+            "alr2appimage"
+        ]
+    },
+    {
+        "name": "alire",
+        "crates": [
+            "alr2appimage",
+            "getada",
+            "distance"
+        ]
+    },
+    {
+        "name": "packaging",
+        "crates": [
+            "alr2appimage"
+        ]
+    },
+    {
+        "name": "itsybitsy",
+        "crates": [
+            "itsybitsy_bsp",
+            "itsybitsy_rp2040_bsp"
+        ]
+    },
+    {
+        "name": "markup",
+        "crates": [
+            "lml"
+        ]
+    },
+    {
+        "name": "language",
+        "crates": [
+            "lml",
+            "sparforte"
+        ]
+    },
+    {
+        "name": "valkey",
+        "crates": [
+            "sparrow_valkey"
+        ]
+    },
+    {
+        "name": "redis",
+        "crates": [
+            "sparrow_valkey",
+            "redis"
+        ]
+    },
+    {
+        "name": "sessions",
+        "crates": [
+            "sparrow_valkey"
+        ]
+    },
+    {
+        "name": "lvgl",
+        "crates": [
+            "lvgl_ada_simulator",
+            "lvgl_ada",
+            "lvgl_ada_examples"
+        ]
+    },
+    {
+        "name": "sqrt",
+        "crates": [
+            "spark_math"
+        ]
+    },
+    {
+        "name": "stm32f411",
+        "crates": [
+            "light_stm32f4xx",
+            "light_tasking_stm32f4xx",
+            "embedded_stm32f4xx"
+        ]
+    },
+    {
+        "name": "user-input",
+        "crates": [
+            "io_utils",
+            "clic"
+        ]
+    },
+    {
+        "name": "extract",
+        "crates": [
+            "dependency_graph_extractor"
+        ]
+    },
+    {
+        "name": "dependency",
+        "crates": [
+            "dependency_graph_extractor"
+        ]
+    },
+    {
+        "name": "analysis",
+        "crates": [
+            "dependency_graph_extractor",
+            "gnatcov_bin",
+            "gnatcov",
+            "rejuvenation",
+            "anagram",
+            "adalang_analyzer"
+        ]
+    },
+    {
+        "name": "graph",
+        "crates": [
+            "dependency_graph_extractor"
+        ]
+    },
+    {
+        "name": "graphml",
+        "crates": [
+            "dependency_graph_extractor"
+        ]
+    },
+    {
+        "name": "response",
+        "crates": [
+            "lace"
+        ]
+    },
+    {
+        "name": "subject",
+        "crates": [
+            "lace"
+        ]
+    },
+    {
+        "name": "tiny",
+        "crates": [
+            "tiny_rp2040_bsp"
+        ]
+    },
+    {
+        "name": "stm32f0",
+        "crates": [
+            "light_stm32f0xx",
+            "light_tasking_stm32f0xx",
+            "stm32f0x2_hal",
+            "embedded_stm32f0xx"
+        ]
+    },
+    {
+        "name": "swig",
+        "crates": [
+            "swig4ada_support",
+            "swig4ada",
+            "swig4ada_gui"
+        ]
+    },
+    {
+        "name": "powerline",
+        "crates": [
+            "pla_util"
+        ]
+    },
+    {
+        "name": "aadl",
+        "crates": [
+            "ocarina_lib"
+        ]
+    },
+    {
+        "name": "argparse",
+        "crates": [
+            "press_utils"
+        ]
+    },
+    {
+        "name": "reports",
+        "crates": [
+            "printer_toolkit"
+        ]
+    },
+    {
+        "name": "charts",
+        "crates": [
+            "printer_toolkit"
+        ]
+    },
+    {
+        "name": "twi",
+        "crates": [
+            "a0b_atsam3x8e_twi_i2c"
+        ]
+    },
+    {
+        "name": "grammar",
+        "crates": [
+            "ayacc",
+            "aflex",
+            "anagram",
+            "grammaticus"
+        ]
+    },
+    {
+        "name": "2023",
+        "crates": [
+            "aoa_23"
+        ]
+    },
+    {
+        "name": "ranger",
+        "crates": [
+            "pico_ultrasonic_ranger"
+        ]
+    },
+    {
+        "name": "grove",
+        "crates": [
+            "pico_ultrasonic_ranger"
+        ]
+    },
+    {
+        "name": "ultrasonic",
+        "crates": [
+            "pico_ultrasonic_ranger"
+        ]
+    },
+    {
+        "name": "formal-verify",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "gnatprove",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "sbom",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "tests",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "code-coverage",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "do-178c",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "iso-26262",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "iec-62304",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "asil",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "compliance",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "developer-tools",
+        "crates": [
+            "covex"
+        ]
+    },
+    {
+        "name": "csv",
+        "crates": [
+            "field_spans",
+            "excel_writer"
+        ]
+    },
+    {
+        "name": "data",
+        "crates": [
+            "field_spans",
+            "qplt",
+            "crc_32"
+        ]
+    },
+    {
+        "name": "box2d",
+        "crates": [
+            "df_box2d"
+        ]
+    },
+    {
+        "name": "licensing",
+        "crates": [
+            "keynub_licdongle"
+        ]
+    },
+    {
+        "name": "copy-protection",
+        "crates": [
+            "keynub_licdongle"
+        ]
+    },
+    {
+        "name": "dongle",
+        "crates": [
+            "keynub_licdongle"
+        ]
+    },
+    {
+        "name": "fat",
+        "crates": [
+            "adl_middleware"
+        ]
+    },
+    {
+        "name": "ethernet",
+        "crates": [
+            "ieee_ethernet"
+        ]
+    },
+    {
+        "name": "ieee802-3",
+        "crates": [
+            "ieee_ethernet"
+        ]
+    },
+    {
+        "name": "ada-mode",
+        "crates": [
+            "emacs_ada_mode"
+        ]
+    },
+    {
+        "name": "mcp2221",
+        "crates": [
+            "mcp2221"
+        ]
+    },
+    {
+        "name": "terrain",
+        "crates": [
+            "orka_plugin_terrain"
+        ]
+    },
+    {
+        "name": "theatre",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "mp3",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "soundtrack",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "wav",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "flac",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "ogg",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "ffplay",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "aplaymidi",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "playsmf",
+        "crates": [
+            "emdee"
+        ]
+    },
+    {
+        "name": "sockets",
+        "crates": [
+            "sparrow_io"
+        ]
+    },
+    {
+        "name": "epoll",
+        "crates": [
+            "sparrow_io",
+            "sparrow_http",
+            "epoll"
+        ]
+    },
+    {
+        "name": "kqueue",
+        "crates": [
+            "sparrow_io"
+        ]
+    },
+    {
+        "name": "webview",
+        "crates": [
+            "ali_parse"
+        ]
+    },
+    {
+        "name": "wordlist",
+        "crates": [
+            "wordlist"
+        ]
+    },
+    {
+        "name": "english",
+        "crates": [
+            "wordlist",
+            "metaphone"
+        ]
+    },
+    {
+        "name": "resp",
+        "crates": [
+            "redis"
+        ]
+    },
+    {
+        "name": "xoshiro",
+        "crates": [
+            "xoshiro"
+        ]
+    },
+    {
+        "name": "rng",
+        "crates": [
+            "xoshiro",
+            "rand"
+        ]
+    },
+    {
+        "name": "bbc",
+        "crates": [
+            "microbit_bsp"
+        ]
+    },
+    {
+        "name": "buffer",
+        "crates": [
+            "sparrow_core",
+            "octet_memory_stream"
+        ]
+    },
+    {
+        "name": "utf8",
+        "crates": [
+            "sparrow_core"
+        ]
+    },
+    {
+        "name": "types",
+        "crates": [
+            "a0b_base"
+        ]
+    },
+    {
+        "name": "builtins",
+        "crates": [
+            "a0b_base"
+        ]
+    },
+    {
+        "name": "property",
+        "crates": [
+            "strategy"
+        ]
+    },
+    {
+        "name": "atsamd51",
+        "crates": [
+            "samd51_hal"
+        ]
+    },
+    {
+        "name": "microchip",
+        "crates": [
+            "samd51_hal"
+        ]
+    },
+    {
+        "name": "atmel",
+        "crates": [
+            "samd51_hal"
+        ]
+    },
+    {
+        "name": "yamlscript",
+        "crates": [
+            "yamlscript"
+        ]
+    },
+    {
+        "name": "atari",
+        "crates": [
+            "atari_exe_tools",
+            "atari_atr_tools"
+        ]
+    },
+    {
+        "name": "ada-2022",
+        "crates": [
+            "atari_exe_tools",
+            "atari_atr_tools",
+            "hp41cx_tools",
+            "swiss_micros_tools"
+        ]
+    },
+    {
+        "name": "arguments",
+        "crates": [
+            "clara",
+            "getopt"
+        ]
+    },
+    {
+        "name": "type-safe",
+        "crates": [
+            "clara"
+        ]
+    },
+    {
+        "name": "gfm",
+        "crates": [
+            "markdown"
+        ]
+    },
+    {
+        "name": "commonmark",
+        "crates": [
+            "markdown"
+        ]
+    },
+    {
+        "name": "iblt",
+        "crates": [
+            "iblt"
+        ]
+    },
+    {
+        "name": "bloom",
+        "crates": [
+            "iblt"
+        ]
+    },
+    {
+        "name": "reconciliation",
+        "crates": [
+            "iblt"
+        ]
+    },
+    {
+        "name": "sync",
+        "crates": [
+            "iblt"
+        ]
+    },
+    {
+        "name": "4x",
+        "crates": [
+            "honki_tonks_zivilisationen"
+        ]
+    },
+    {
+        "name": "roundbased",
+        "crates": [
+            "honki_tonks_zivilisationen"
+        ]
+    },
+    {
+        "name": "strategy",
+        "crates": [
+            "honki_tonks_zivilisationen"
+        ]
+    },
+    {
+        "name": "adafruit",
+        "crates": [
+            "pygamer_bsp",
+            "pygamer_simulator"
+        ]
+    },
+    {
+        "name": "power",
+        "crates": [
+            "powerjoular",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "energy",
+        "crates": [
+            "powerjoular",
+            "adamodbus",
+            "joularcore"
+        ]
+    },
+    {
+        "name": "bar",
+        "crates": [
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "code",
+        "crates": [
+            "bar_codes",
+            "septum"
+        ]
+    },
+    {
+        "name": "bar-code",
+        "crates": [
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "datamatrix",
+        "crates": [
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "data-matrix",
+        "crates": [
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "qr-code",
+        "crates": [
+            "bar_codes"
+        ]
+    },
+    {
+        "name": "ssh",
+        "crates": [
+            "ssh_protocol"
+        ]
+    },
+    {
+        "name": "endianness",
+        "crates": [
+            "endianness"
+        ]
+    },
+    {
+        "name": "template-engine",
+        "crates": [
+            "mold_lib",
+            "mold"
+        ]
+    },
+    {
+        "name": "template-repo",
+        "crates": [
+            "mold_lib",
+            "mold"
+        ]
+    },
+    {
+        "name": "capability",
+        "crates": [
+            "termicap"
+        ]
+    },
+    {
+        "name": "detection",
+        "crates": [
+            "termicap"
+        ]
+    },
+    {
+        "name": "color",
+        "crates": [
+            "termicap",
+            "gid"
+        ]
+    },
+    {
+        "name": "is-tty",
+        "crates": [
+            "termicap"
+        ]
+    },
+    {
+        "name": "bsd",
+        "crates": [
+            "termicap"
+        ]
+    },
+    {
+        "name": "mvc",
+        "crates": [
+            "meadowsweet_jintp",
+            "meadowsweet"
+        ]
+    },
+    {
+        "name": "input",
+        "crates": [
+            "orka_awt",
+            "evdev"
+        ]
+    },
+    {
+        "name": "gamepad",
+        "crates": [
+            "orka_awt"
+        ]
+    },
+    {
+        "name": "directory",
+        "crates": [
+            "den",
+            "stablecoin_hot_submit"
+        ]
+    },
+    {
+        "name": "folder",
+        "crates": [
+            "den"
+        ]
+    },
+    {
+        "name": "enumeration",
+        "crates": [
+            "den"
+        ]
+    },
+    {
+        "name": "traversal",
+        "crates": [
+            "den"
+        ]
+    },
+    {
+        "name": "softlink",
+        "crates": [
+            "den"
+        ]
+    },
+    {
+        "name": "boolean",
+        "crates": [
+            "dirty_booleans",
+            "bit_sets"
+        ]
+    },
+    {
+        "name": "dirty",
+        "crates": [
+            "dirty_booleans"
+        ]
+    },
+    {
+        "name": "comparison",
+        "crates": [
+            "dirty_booleans"
+        ]
+    },
+    {
+        "name": "automaton",
+        "crates": [
+            "automate"
+        ]
+    },
+    {
+        "name": "netif",
+        "crates": [
+            "espidf_netif"
+        ]
+    },
+    {
+        "name": "simple",
+        "crates": [
+            "vanilla"
+        ]
+    },
+    {
+        "name": "substitute",
+        "crates": [
+            "vanilla"
+        ]
+    },
+    {
+        "name": "vanilla",
+        "crates": [
+            "vanilla"
+        ]
+    },
+    {
+        "name": "escape",
+        "crates": [
+            "bbs_ansiterm",
+            "ansiada"
+        ]
+    },
+    {
+        "name": "syslog",
+        "crates": [
+            "gnatcoll_syslog"
+        ]
+    },
+    {
+        "name": "education",
+        "crates": [
+            "learnadainy"
+        ]
+    },
+    {
+        "name": "list",
+        "crates": [
+            "list_image"
+        ]
+    },
+    {
+        "name": "iterator",
+        "crates": [
+            "list_image"
+        ]
+    },
+    {
+        "name": "zlib",
+        "crates": [
+            "z_compression",
+            "gnatcoll_zlib"
+        ]
+    },
+    {
+        "name": "parallel",
+        "crates": [
+            "lwt",
+            "parallelize"
+        ]
+    },
+    {
+        "name": "openmp",
+        "crates": [
+            "lwt",
+            "gnatcoll_omp"
+        ]
+    },
+    {
+        "name": "coverage",
+        "crates": [
+            "gnatcov_bin",
+            "gnatcov"
+        ]
+    },
+    {
+        "name": "windowed",
+        "crates": [
+            "labs_solar_system"
+        ]
+    },
+    {
+        "name": "desktop",
+        "crates": [
+            "gwindows"
+        ]
+    },
+    {
+        "name": "rad",
+        "crates": [
+            "gwindows"
+        ]
+    },
+    {
+        "name": "toolkit",
+        "crates": [
+            "gwindows"
+        ]
+    },
+    {
+        "name": "stm32h7",
+        "crates": [
+            "light_fk723m1_zgt6",
+            "a0b_stm32h723"
+        ]
+    },
+    {
+        "name": "stm32h723",
+        "crates": [
+            "light_fk723m1_zgt6",
+            "a0b_stm32h723"
+        ]
+    },
+    {
+        "name": "fk723m1",
+        "crates": [
+            "light_fk723m1_zgt6"
+        ]
+    },
+    {
+        "name": "font",
+        "crates": [
+            "tiny_text"
+        ]
+    },
+    {
+        "name": "jwt",
+        "crates": [
+            "sparrow_jwt",
+            "jwt",
+            "security"
+        ]
+    },
+    {
+        "name": "authentication",
+        "crates": [
+            "sparrow_jwt",
+            "security"
+        ]
+    },
+    {
+        "name": "excel",
+        "crates": [
+            "excel_writer"
+        ]
+    },
+    {
+        "name": "spreadsheet",
+        "crates": [
+            "excel_writer"
+        ]
+    },
+    {
+        "name": "xls",
+        "crates": [
+            "excel_writer"
+        ]
+    },
+    {
+        "name": "ali",
+        "crates": [
+            "gnatcoll_xref"
+        ]
+    },
+    {
+        "name": "regex",
+        "crates": [
+            "simple_regex"
+        ]
+    },
+    {
+        "name": "blake3",
+        "crates": [
+            "blake3"
+        ]
+    },
+    {
+        "name": "aor",
+        "crates": [
+            "aor_jsona"
+        ]
+    },
+    {
+        "name": "metaphone",
+        "crates": [
+            "metaphone"
+        ]
+    },
+    {
+        "name": "phonetic",
+        "crates": [
+            "metaphone"
+        ]
+    },
+    {
+        "name": "ccsds",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "space",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "telemetry",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "telecommand",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "satellite",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "cfdp",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "aos",
+        "crates": [
+            "ccsds_ada"
+        ]
+    },
+    {
+        "name": "puzzle",
+        "crates": [
+            "play_2048"
+        ]
+    },
+    {
+        "name": "bigint",
+        "crates": [
+            "bigints",
+            "rand_bigints"
+        ]
+    },
+    {
+        "name": "constant-time",
+        "crates": [
+            "bigints"
+        ]
+    },
+    {
+        "name": "deep-learning",
+        "crates": [
+            "neural_kit"
+        ]
+    },
+    {
+        "name": "ml",
+        "crates": [
+            "neural_kit"
+        ]
+    },
+    {
+        "name": "neural-network",
+        "crates": [
+            "neural_kit"
+        ]
+    },
+    {
+        "name": "linear-algebra",
+        "crates": [
+            "neural_kit",
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "wordle",
+        "crates": [
+            "wordle",
+            "wordlelib"
+        ]
+    },
+    {
+        "name": "sensirion",
+        "crates": [
+            "a0b_sensirion"
+        ]
+    },
+    {
+        "name": "gltf",
+        "crates": [
+            "orka_tools",
+            "orka",
+            "orka_plugin_gltf"
+        ]
+    },
+    {
+        "name": "ktx",
+        "crates": [
+            "orka_tools",
+            "orka"
+        ]
+    },
+    {
+        "name": "stopwatch",
+        "crates": [
+            "stopwatch"
+        ]
+    },
+    {
+        "name": "chronometer",
+        "crates": [
+            "stopwatch"
+        ]
+    },
+    {
+        "name": "secret",
+        "crates": [
+            "secretada"
+        ]
+    },
+    {
+        "name": "plot",
+        "crates": [
+            "qplt"
+        ]
+    },
+    {
+        "name": "prolog",
+        "crates": [
+            "prolog"
+        ]
+    },
+    {
+        "name": "logic",
+        "crates": [
+            "prolog"
+        ]
+    },
+    {
+        "name": "libgomp",
+        "crates": [
+            "gnatcoll_omp"
+        ]
+    },
+    {
+        "name": "split",
+        "crates": [
+            "splitter"
+        ]
+    },
+    {
+        "name": "token",
+        "crates": [
+            "splitter",
+            "jwt"
+        ]
+    },
+    {
+        "name": "tokenizer",
+        "crates": [
+            "splitter"
+        ]
+    },
+    {
+        "name": "parsing",
+        "crates": [
+            "splitter"
+        ]
+    },
+    {
+        "name": "chacha20",
+        "crates": [
+            "chacha20",
+            "rand"
+        ]
+    },
+    {
+        "name": "calculator",
+        "crates": [
+            "hp41cx_tools",
+            "swiss_micros_tools"
+        ]
+    },
+    {
+        "name": "hp-41cx",
+        "crates": [
+            "hp41cx_tools"
+        ]
+    },
+    {
+        "name": "dm41x",
+        "crates": [
+            "hp41cx_tools"
+        ]
+    },
+    {
+        "name": "px41cx",
+        "crates": [
+            "hp41cx_tools"
+        ]
+    },
+    {
+        "name": "azip",
+        "crates": [
+            "azip"
+        ]
+    },
+    {
+        "name": "file-manager",
+        "crates": [
+            "azip"
+        ]
+    },
+    {
+        "name": "eeprom",
+        "crates": [
+            "eeprom_i2c"
+        ]
+    },
+    {
+        "name": "cose",
+        "crates": [
+            "cose_ada"
+        ]
+    },
+    {
+        "name": "rfc9052",
+        "crates": [
+            "cose_ada"
+        ]
+    },
+    {
+        "name": "webauthn",
+        "crates": [
+            "cose_ada"
+        ]
+    },
+    {
+        "name": "evdev",
+        "crates": [
+            "evdev"
+        ]
+    },
+    {
+        "name": "force-feedback",
+        "crates": [
+            "evdev"
+        ]
+    },
+    {
+        "name": "prometheus",
+        "crates": [
+            "prometheus"
+        ]
+    },
+    {
+        "name": "metrics",
+        "crates": [
+            "prometheus",
+            "distance"
+        ]
+    },
+    {
+        "name": "ini",
+        "crates": [
+            "ini_files"
+        ]
+    },
+    {
+        "name": "ini-file",
+        "crates": [
+            "ini_files"
+        ]
+    },
+    {
+        "name": "cfg",
+        "crates": [
+            "ini_files"
+        ]
+    },
+    {
+        "name": "cfg-file",
+        "crates": [
+            "ini_files"
+        ]
+    },
+    {
+        "name": "configuration",
+        "crates": [
+            "ini_files",
+            "tinyaml"
+        ]
+    },
+    {
+        "name": "units",
+        "crates": [
+            "bbs"
+        ]
+    },
+    {
+        "name": "riff",
+        "crates": [
+            "audio_base",
+            "audio_wavefiles"
+        ]
+    },
+    {
+        "name": "elevator",
+        "crates": [
+            "elevator"
+        ]
+    },
+    {
+        "name": "teaching",
+        "crates": [
+            "elevator"
+        ]
+    },
+    {
+        "name": "sha3",
+        "crates": [
+            "libkeccak",
+            "sha3"
+        ]
+    },
+    {
+        "name": "keccak",
+        "crates": [
+            "libkeccak",
+            "sha3"
+        ]
+    },
+    {
+        "name": "gimli",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "ascon",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "shake",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "cshake",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "kmac",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "tuplehash",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "parallelhash",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "kangarootwelve",
+        "crates": [
+            "libkeccak"
+        ]
+    },
+    {
+        "name": "file",
+        "crates": [
+            "file_formats_java_class",
+            "magicada"
+        ]
+    },
+    {
+        "name": "formats",
+        "crates": [
+            "file_formats_java_class"
+        ]
+    },
+    {
+        "name": "class",
+        "crates": [
+            "file_formats_java_class"
+        ]
+    },
+    {
+        "name": "cortex-m",
+        "crates": [
+            "a0b_armv7m"
+        ]
+    },
+    {
+        "name": "cortex-m3",
+        "crates": [
+            "a0b_armv7m"
+        ]
+    },
+    {
+        "name": "cortex-m4",
+        "crates": [
+            "a0b_armv7m"
+        ]
+    },
+    {
+        "name": "cortex-m7",
+        "crates": [
+            "a0b_armv7m"
+        ]
+    },
+    {
+        "name": "matrices",
+        "crates": [
+            "gnat_math_extensions"
+        ]
+    },
+    {
+        "name": "blas",
+        "crates": [
+            "gnat_math_extensions"
+        ]
+    },
+    {
+        "name": "lapack",
+        "crates": [
+            "gnat_math_extensions"
+        ]
+    },
+    {
+        "name": "blog",
+        "crates": [
+            "awa"
+        ]
+    },
+    {
+        "name": "metric",
+        "crates": [
+            "libadalang_tools"
+        ]
+    },
+    {
+        "name": "gnatmetric",
+        "crates": [
+            "libadalang_tools"
+        ]
+    },
+    {
+        "name": "gnatpp",
+        "crates": [
+            "libadalang_tools"
+        ]
+    },
+    {
+        "name": "gnatstub",
+        "crates": [
+            "libadalang_tools"
+        ]
+    },
+    {
+        "name": "openssl",
+        "crates": [
+            "sparrow_crypto"
+        ]
+    },
+    {
+        "name": "argon2",
+        "crates": [
+            "sparrow_crypto"
+        ]
+    },
+    {
+        "name": "hmac",
+        "crates": [
+            "sparrow_crypto",
+            "hmac_ada",
+            "hmac",
+            "paymos"
+        ]
+    },
+    {
+        "name": "ml-dsa",
+        "crates": [
+            "ml_dsa"
+        ]
+    },
+    {
+        "name": "dilithium",
+        "crates": [
+            "ml_dsa"
+        ]
+    },
+    {
+        "name": "post-quantum",
+        "crates": [
+            "ml_dsa",
+            "ml_kem"
+        ]
+    },
+    {
+        "name": "jws",
+        "crates": [
+            "jwt"
+        ]
+    },
+    {
+        "name": "computational",
+        "crates": [
+            "cgk"
+        ]
+    },
+    {
+        "name": "texcad",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "tex",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "latex",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "cad",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "picture",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "draw",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "drawing",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "vector-graphics",
+        "crates": [
+            "texcad"
+        ]
+    },
+    {
+        "name": "levenshtein",
+        "crates": [
+            "levenshtein_distance",
+            "distance"
+        ]
+    },
+    {
+        "name": "algorithm",
+        "crates": [
+            "levenshtein_distance"
+        ]
+    },
+    {
+        "name": "modbus",
+        "crates": [
+            "adamodbus"
+        ]
+    },
+    {
+        "name": "tcp",
+        "crates": [
+            "adamodbus"
+        ]
+    },
+    {
+        "name": "industrial",
+        "crates": [
+            "adamodbus"
+        ]
+    },
+    {
+        "name": "sunspec",
+        "crates": [
+            "adamodbus"
+        ]
+    },
+    {
+        "name": "solar",
+        "crates": [
+            "adamodbus"
+        ]
+    },
+    {
+        "name": "hexapod",
+        "crates": [
+            "hexapod_simulation_telemetry"
+        ]
+    },
+    {
+        "name": "robot",
+        "crates": [
+            "hexapod_simulation_telemetry"
+        ]
+    },
+    {
+        "name": "trees",
+        "crates": [
+            "stephes_ada_library",
+            "binary_trees"
+        ]
+    },
+    {
+        "name": "rtos",
+        "crates": [
+            "hirtos"
+        ]
+    },
+    {
+        "name": "vulkan",
+        "crates": [
+            "df_vulkan"
+        ]
+    },
+    {
+        "name": "gnatcoll-db",
+        "crates": [
+            "gnatcoll_sql",
+            "gnatcoll_postgres",
+            "gnatcoll_sqlite"
+        ]
+    },
+    {
+        "name": "rfc2104",
+        "crates": [
+            "hmac_ada"
+        ]
+    },
+    {
+        "name": "resource",
+        "crates": [
+            "are"
+        ]
+    },
+    {
+        "name": "embedder",
+        "crates": [
+            "are"
+        ]
+    },
+    {
+        "name": "options",
+        "crates": [
+            "getopt"
+        ]
+    },
+    {
+        "name": "flags",
+        "crates": [
+            "getopt"
+        ]
+    },
+    {
+        "name": "getopt",
+        "crates": [
+            "getopt"
+        ]
+    },
+    {
+        "name": "postgres",
+        "crates": [
+            "gnatcoll_postgres"
+        ]
+    },
+    {
+        "name": "algorithms",
+        "crates": [
+            "distance"
+        ]
+    },
+    {
+        "name": "similarity",
+        "crates": [
+            "distance"
+        ]
+    },
+    {
+        "name": "high-integrity",
+        "crates": [
+            "distance"
+        ]
+    },
+    {
+        "name": "data-science",
+        "crates": [
+            "distance"
+        ]
+    },
+    {
+        "name": "widgets",
+        "crates": [
+            "aicwl",
+            "ada_gui"
+        ]
+    },
+    {
+        "name": "gauge",
+        "crates": [
+            "aicwl"
+        ]
+    },
+    {
+        "name": "message",
+        "crates": [
+            "rabbitmq"
+        ]
+    },
+    {
+        "name": "oracle",
+        "crates": [
+            "matreshka_sql_oracle"
+        ]
+    },
+    {
+        "name": "quaternion",
+        "crates": [
+            "orka_transforms"
+        ]
+    },
+    {
+        "name": "lexer",
+        "crates": [
+            "opentoken"
+        ]
+    },
+    {
+        "name": "mustache",
+        "crates": [
+            "sparrow_templates"
+        ]
+    },
+    {
+        "name": "file-size",
+        "crates": [
+            "rsfile"
+        ]
+    },
+    {
+        "name": "line",
+        "crates": [
+            "lined"
+        ]
+    },
+    {
+        "name": "no-std",
+        "crates": [
+            "lvgl_ada",
+            "icm20948"
+        ]
+    },
+    {
+        "name": "selenium",
+        "crates": [
+            "webdriver"
+        ]
+    },
+    {
+        "name": "chrome",
+        "crates": [
+            "webdriver"
+        ]
+    },
+    {
+        "name": "python2",
+        "crates": [
+            "gnatcoll_python"
+        ]
+    },
+    {
+        "name": "binarytrees",
+        "crates": [
+            "binary_trees"
+        ]
+    },
+    {
+        "name": "noaccess",
+        "crates": [
+            "binary_trees"
+        ]
+    },
+    {
+        "name": "numbers",
+        "crates": [
+            "image_random"
+        ]
+    },
+    {
+        "name": "camera",
+        "crates": [
+            "image_random"
+        ]
+    },
+    {
+        "name": "gherkin",
+        "crates": [
+            "bbt"
+        ]
+    },
+    {
+        "name": "tdd",
+        "crates": [
+            "bbt"
+        ]
+    },
+    {
+        "name": "bdd",
+        "crates": [
+            "bbt"
+        ]
+    },
+    {
+        "name": "gnatformat",
+        "crates": [
+            "gnatformat_bin"
+        ]
+    },
+    {
+        "name": "prettier",
+        "crates": [
+            "gnatformat_bin"
+        ]
+    },
+    {
+        "name": "getrandom",
+        "crates": [
+            "rand"
+        ]
+    },
+    {
+        "name": "rf",
+        "crates": [
+            "radio_kit"
+        ]
+    },
+    {
+        "name": "carrier",
+        "crates": [
+            "radio_kit"
+        ]
+    },
+    {
+        "name": "dm16l",
+        "crates": [
+            "swiss_micros_tools"
+        ]
+    },
+    {
+        "name": "ip",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "ipv4",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "icmp",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "udp",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "arp",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "dns",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "dhcp",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "ntp",
+        "crates": [
+            "enet"
+        ]
+    },
+    {
+        "name": "validation",
+        "crates": [
+            "tinyaml"
+        ]
+    },
+    {
+        "name": "strictyaml",
+        "crates": [
+            "tinyaml"
+        ]
+    },
+    {
+        "name": "zstd",
+        "crates": [
+            "indexed_records"
+        ]
+    },
+    {
+        "name": "records",
+        "crates": [
+            "indexed_records"
+        ]
+    },
+    {
+        "name": "mof",
+        "crates": [
+            "matreshka_amf"
+        ]
+    },
+    {
+        "name": "highlight",
+        "crates": [
+            "emacs_gpr_mode",
+            "emacs_wisitoken_grammar_mode"
+        ]
+    },
+    {
+        "name": "object",
+        "crates": [
+            "bfdada"
+        ]
+    },
+    {
+        "name": "elf",
+        "crates": [
+            "bfdada"
+        ]
+    },
+    {
+        "name": "symbols",
+        "crates": [
+            "bfdada"
+        ]
+    },
+    {
+        "name": "disassembler",
+        "crates": [
+            "bfdada"
+        ]
+    },
+    {
+        "name": "collection",
+        "crates": [
+            "simple_components"
+        ]
+    },
+    {
+        "name": "pretty",
+        "crates": [
+            "ada_pretty"
+        ]
+    },
+    {
+        "name": "printing",
+        "crates": [
+            "ada_pretty"
+        ]
+    },
+    {
+        "name": "coroutine",
+        "crates": [
+            "task_coroutines"
+        ]
+    },
+    {
+        "name": "led",
+        "crates": [
+            "ltp_305"
+        ]
+    },
+    {
+        "name": "clock",
+        "crates": [
+            "a0b_espidf_timer_clock_timer"
+        ]
+    },
+    {
+        "name": "pam",
+        "crates": [
+            "easy_graphics"
+        ]
+    },
+    {
+        "name": "turtle",
+        "crates": [
+            "easy_graphics"
+        ]
+    },
+    {
+        "name": "stm32g0",
+        "crates": [
+            "embedded_stm32g0xx",
+            "light_stm32g0xx",
+            "light_tasking_stm32g0xx"
+        ]
+    },
+    {
+        "name": "geste",
+        "crates": [
+            "tiled_code_gen"
+        ]
+    },
+    {
+        "name": "tiled",
+        "crates": [
+            "tiled_code_gen"
+        ]
+    },
+    {
+        "name": "ephemeris",
+        "crates": [
+            "ephemeris"
+        ]
+    },
+    {
+        "name": "processes",
+        "crates": [
+            "utilada"
+        ]
+    },
+    {
+        "name": "beans",
+        "crates": [
+            "utilada"
+        ]
+    },
+    {
+        "name": "decoders",
+        "crates": [
+            "utilada"
+        ]
+    },
+    {
+        "name": "stablecoin",
+        "crates": [
+            "stablecoin_hot_submit"
+        ]
+    },
+    {
+        "name": "payments",
+        "crates": [
+            "stablecoin_hot_submit",
+            "paymos"
+        ]
+    },
+    {
+        "name": "submit",
+        "crates": [
+            "stablecoin_hot_submit"
+        ]
+    },
+    {
+        "name": "sdk",
+        "crates": [
+            "stablecoin_hot_submit"
+        ]
+    },
+    {
+        "name": "hex",
+        "crates": [
+            "hex_string",
+            "hex_format"
+        ]
+    },
+    {
+        "name": "standard",
+        "crates": [
+            "standard_atomic_ops"
+        ]
+    },
+    {
+        "name": "integration",
+        "crates": [
+            "orka_numerics",
+            "scripted_testing"
+        ]
+    },
+    {
+        "name": "rk4",
+        "crates": [
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "kalman",
+        "crates": [
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "optimization",
+        "crates": [
+            "orka_numerics"
+        ]
+    },
+    {
+        "name": "stb-image",
+        "crates": [
+            "df_stb"
+        ]
+    },
+    {
+        "name": "stb-truetype",
+        "crates": [
+            "df_stb"
+        ]
+    },
+    {
+        "name": "source",
+        "crates": [
+            "ada_caser"
+        ]
+    },
+    {
+        "name": "casing",
+        "crates": [
+            "ada_caser"
+        ]
+    },
+    {
+        "name": "raspberrypi2",
+        "crates": [
+            "muntsos_raspberrypi2"
+        ]
+    },
+    {
+        "name": "gl",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "3d-engine",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "3d-graphics",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "3d-rendering",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "space-partition",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "collision",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "portal",
+        "crates": [
+            "globe_3d"
+        ]
+    },
+    {
+        "name": "scripting",
+        "crates": [
+            "tash",
+            "sparforte",
+            "scripted_testing"
+        ]
+    },
+    {
+        "name": "tcl",
+        "crates": [
+            "tash"
+        ]
+    },
+    {
+        "name": "tk",
+        "crates": [
+            "tash"
+        ]
+    },
+    {
+        "name": "intrusion",
+        "crates": [
+            "aho_corasick"
+        ]
+    },
+    {
+        "name": "aho-corasick",
+        "crates": [
+            "aho_corasick"
+        ]
+    },
+    {
+        "name": "syntax",
+        "crates": [
+            "anagram",
+            "grammaticus"
+        ]
+    },
+    {
+        "name": "bnf",
+        "crates": [
+            "anagram",
+            "grammaticus"
+        ]
+    },
+    {
+        "name": "ebnf",
+        "crates": [
+            "anagram",
+            "grammaticus"
+        ]
+    },
+    {
+        "name": "dasher",
+        "crates": [
+            "dashera"
+        ]
+    },
+    {
+        "name": "edition",
+        "crates": [
+            "toml_slicer"
+        ]
+    },
+    {
+        "name": "progress",
+        "crates": [
+            "progress_indicators"
+        ]
+    },
+    {
+        "name": "animated",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "animation",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "decompress",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "digitization",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "graphic",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "lossy",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "raster",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "rgb",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "rgba",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "steganography",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "transparency",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "transparent",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "jpeg",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "pgm",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "targa",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "webp",
+        "crates": [
+            "gid"
+        ]
+    },
+    {
+        "name": "navigation",
+        "crates": [
+            "geo_mag"
+        ]
+    },
+    {
+        "name": "wmm",
+        "crates": [
+            "geo_mag"
+        ]
+    },
+    {
+        "name": "azimuth",
+        "crates": [
+            "geo_mag"
+        ]
+    },
+    {
+        "name": "declination",
+        "crates": [
+            "geo_mag"
+        ]
+    },
+    {
+        "name": "magnetism",
+        "crates": [
+            "geo_mag"
+        ]
+    },
+    {
+        "name": "execution",
+        "crates": [
+            "parallelize"
+        ]
+    },
+    {
+        "name": "canberra",
+        "crates": [
+            "canberra_ada"
+        ]
+    },
+    {
+        "name": "magnetometer",
+        "crates": [
+            "qmc5883",
+            "hmc5883"
+        ]
+    },
+    {
+        "name": "localisation",
+        "crates": [
+            "felix"
+        ]
+    },
+    {
+        "name": "trigonometry",
+        "crates": [
+            "q_elementary"
+        ]
+    },
+    {
+        "name": "aunit",
+        "crates": [
+            "adacl_aunit"
+        ]
+    },
+    {
+        "name": "assert",
+        "crates": [
+            "adacl_aunit"
+        ]
+    },
+    {
+        "name": "smb",
+        "crates": [
+            "smb"
+        ]
+    },
+    {
+        "name": "smb2",
+        "crates": [
+            "smb"
+        ]
+    },
+    {
+        "name": "smb3",
+        "crates": [
+            "smb"
+        ]
+    },
+    {
+        "name": "ntlm",
+        "crates": [
+            "smb"
+        ]
+    },
+    {
+        "name": "kerberos",
+        "crates": [
+            "smb"
+        ]
+    },
+    {
+        "name": "mqtt",
+        "crates": [
+            "mqttlib"
+        ]
+    },
+    {
+        "name": "mosquitto",
+        "crates": [
+            "mqttlib"
+        ]
+    },
+    {
+        "name": "agents",
+        "crates": [
+            "uarp_sdk"
+        ]
+    },
+    {
+        "name": "magic",
+        "crates": [
+            "magicada",
+            "mage_hat"
+        ]
+    },
+    {
+        "name": "xmpp",
+        "crates": [
+            "axmpp"
+        ]
+    },
+    {
+        "name": "jabber",
+        "crates": [
+            "axmpp"
+        ]
+    },
+    {
+        "name": "iso3309",
+        "crates": [
+            "crc_32"
+        ]
+    },
+    {
+        "name": "glib",
+        "crates": [
+            "spawn_glib"
+        ]
+    },
+    {
+        "name": "octet",
+        "crates": [
+            "octet_memory_stream"
+        ]
+    },
+    {
+        "name": "memory",
+        "crates": [
+            "octet_memory_stream"
+        ]
+    },
+    {
+        "name": "icm20948",
+        "crates": [
+            "icm20948"
+        ]
+    },
+    {
+        "name": "atmosphere",
+        "crates": [
+            "orka_plugin_atmosphere"
+        ]
+    },
+    {
+        "name": "earth",
+        "crates": [
+            "orka_plugin_atmosphere"
+        ]
+    },
+    {
+        "name": "backoff",
+        "crates": [
+            "backoff"
+        ]
+    },
+    {
+        "name": "retry",
+        "crates": [
+            "backoff"
+        ]
+    },
+    {
+        "name": "jitter",
+        "crates": [
+            "backoff"
+        ]
+    },
+    {
+        "name": "contour",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "contour-plot",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "formula-parser",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "fractal",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "kutta",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "pareto",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "poisson",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "polynomial",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "probability",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "rational",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "runge",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "runge-kutta",
+        "crates": [
+            "mathpaqs"
+        ]
+    },
+    {
+        "name": "wear-levelling",
+        "crates": [
+            "espidf_wear_levelling"
+        ]
+    },
+    {
+        "name": "collections",
+        "crates": [
+            "swan"
+        ]
+    },
+    {
+        "name": "sci",
+        "crates": [
+            "sciada"
+        ]
+    },
+    {
+        "name": "scientific",
+        "crates": [
+            "sciada"
+        ]
+    },
+    {
+        "name": "correlations",
+        "crates": [
+            "sciada"
+        ]
+    },
+    {
+        "name": "occurrences",
+        "crates": [
+            "sciada"
+        ]
+    },
+    {
+        "name": "similarities",
+        "crates": [
+            "sciada"
+        ]
+    },
+    {
+        "name": "wifi",
+        "crates": [
+            "espidf_wifi"
+        ]
+    },
+    {
+        "name": "bit",
+        "crates": [
+            "bit_sets"
+        ]
+    },
+    {
+        "name": "set",
+        "crates": [
+            "bit_sets"
+        ]
+    },
+    {
+        "name": "array",
+        "crates": [
+            "bit_sets"
+        ]
+    },
+    {
+        "name": "packed",
+        "crates": [
+            "bit_sets"
+        ]
+    },
+    {
+        "name": "cpm",
+        "crates": [
+            "loadcpm"
+        ]
+    },
+    {
+        "name": "polyline",
+        "crates": [
+            "polyline_settle"
+        ]
+    },
+    {
+        "name": "simplification",
+        "crates": [
+            "polyline_settle"
+        ]
+    },
+    {
+        "name": "gps",
+        "crates": [
+            "polyline_settle",
+            "nmea_0183"
+        ]
+    },
+    {
+        "name": "suika",
+        "crates": [
+            "suika_programing"
+        ]
+    },
+    {
+        "name": "chipmunk",
+        "crates": [
+            "suika_programing"
+        ]
+    },
+    {
+        "name": "lua",
+        "crates": [
+            "ada_lua"
+        ]
+    },
+    {
+        "name": "script",
+        "crates": [
+            "ada_lua"
+        ]
+    },
+    {
+        "name": "oauth2",
+        "crates": [
+            "security"
+        ]
+    },
+    {
+        "name": "permissions",
+        "crates": [
+            "security"
+        ]
+    },
+    {
+        "name": "stablecoins",
+        "crates": [
+            "paymos"
+        ]
+    },
+    {
+        "name": "webhooks",
+        "crates": [
+            "paymos"
+        ]
+    },
+    {
+        "name": "pure",
+        "crates": [
+            "hex_format"
+        ]
+    },
+    {
+        "name": "spiffs",
+        "crates": [
+            "espidf_spiffs"
+        ]
+    },
+    {
+        "name": "kem",
+        "crates": [
+            "adare_hqc256"
+        ]
+    },
+    {
+        "name": "ss512bits",
+        "crates": [
+            "adare_hqc256"
+        ]
+    },
+    {
+        "name": "projects",
+        "crates": [
+            "gnatcoll_projects"
+        ]
+    },
+    {
+        "name": "generalized",
+        "crates": [
+            "wisitoken"
+        ]
+    },
+    {
+        "name": "net",
+        "crates": [
+            "epoll"
+        ]
+    },
+    {
+        "name": "information",
+        "crates": [
+            "sysinfo"
+        ]
+    },
+    {
+        "name": "diagnostics",
+        "crates": [
+            "sysinfo"
+        ]
+    },
+    {
+        "name": "portability",
+        "crates": [
+            "sysinfo"
+        ]
+    },
+    {
+        "name": "bounded",
+        "crates": [
+            "chests"
+        ]
+    },
+    {
+        "name": "wavefiles",
+        "crates": [
+            "audio_wavefiles"
+        ]
+    },
+    {
+        "name": "formatter",
+        "crates": [
+            "prettier_ada"
+        ]
+    },
+    {
+        "name": "ml-kem",
+        "crates": [
+            "ml_kem"
+        ]
+    },
+    {
+        "name": "transport",
+        "crates": [
+            "transport_kit"
+        ]
+    },
+    {
+        "name": "uart",
+        "crates": [
+            "transport_kit"
+        ]
+    },
+    {
+        "name": "cobs",
+        "crates": [
+            "cobs"
+        ]
+    },
+    {
+        "name": "countries",
+        "crates": [
+            "iso"
+        ]
+    },
+    {
+        "name": "currencies",
+        "crates": [
+            "iso"
+        ]
+    },
+    {
+        "name": "iso-1366",
+        "crates": [
+            "iso"
+        ]
+    },
+    {
+        "name": "iso-4217",
+        "crates": [
+            "iso"
+        ]
+    }
+]
